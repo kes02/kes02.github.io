@@ -158,8 +158,6 @@ body {
 .resume-contact a:hover { text-decoration: underline; }
 
 
-.print-only { display: none; }
-.resume-en-print { display: none; }
 
 
 .lang-toggle {
@@ -212,7 +210,6 @@ body {
 .portfolio-index-header p { font-size: 17px; margin: 0; color: #52606c; }
 .portfolio-all-download { display: inline-block; margin-top: 14px; color: #244b70; font-weight: 700; text-underline-offset: 3px; }
 
-.portfolio-type { color: #7a5639; font-size: 13px; font-weight: 700; margin: 0 0 10px; }
 .portfolio-index-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 22px; margin-top: 24px; }
 .portfolio-index-actions a,
 .portfolio-detail-actions a { color: #244b70; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
@@ -238,11 +235,10 @@ body {
 .portfolio-meta div { padding: 12px 0; border-bottom: 1px solid #ccd4da; }
 .portfolio-meta dt { color: #687681; font-size: 12px; font-weight: 700; margin-bottom: 3px; }
 .portfolio-meta dd { margin: 0; font-size: 14px; line-height: 1.4; font-weight: 600; }
-.portfolio-result { margin: 26px 0 0; padding: 17px 22px; background: #eaf2f7; border-radius: 9px; font-weight: 700; color: #214360; }
+.portfolio-result { margin: 26px 0 0; padding: 17px 22px; background: #fff; border: 1px solid #ccd4da; border-radius: 9px; font-weight: 700; color: #214360; }
 .portfolio-detail-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 24px; margin: 25px 0 32px; }
-.portfolio-visual { margin: 0 0 46px; overflow: hidden; border-radius: 12px; background: #f1f3f5; }
+.portfolio-visual { margin: 0 0 46px; overflow: hidden; border-radius: 12px; background: #fff; }
 .portfolio-visual img { display: block; width: 100%; max-height: 500px; object-fit: contain; }
-.portfolio-visual-buddybird { background: #fff2e1; }
 .portfolio-visual-buddybird img { object-fit: cover; }
 .portfolio-visual-alledin img { max-height: 440px; }
 .portfolio-visual-light-crm img { padding: 20px; }
@@ -265,16 +261,56 @@ body {
 .portfolio-review-heading span { color: #687681; font-size: 13px; white-space: nowrap; }
 .portfolio-review > p { max-width: 85ch; line-height: 1.7; }
 .portfolio-review-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 24px 0 30px; }
-.portfolio-review-metrics div { padding: 20px; border-radius: 9px; background: #fff4e9; }
+.portfolio-review-metrics div { padding: 20px; border-radius: 9px; background: #fff; border: 1px solid #dbe2e7; }
 .portfolio-review-metrics strong { display: block; color: #a7510c; font-size: 28px; line-height: 1.2; }
 .portfolio-review-metrics span { display: block; margin-top: 6px; color: #574a40; font-size: 13px; }
 .portfolio-review h3 { margin: 0 0 12px; font-size: 17px; }
 .portfolio-review ol { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; padding: 0; list-style: none; counter-reset: pipeline; }
-.portfolio-review ol li { position: relative; margin: 0; padding: 32px 14px 15px; background: #f3f6f8; border-radius: 7px; font-size: 14px; line-height: 1.5; counter-increment: pipeline; }
+.portfolio-review ol li { position: relative; margin: 0; padding: 32px 14px 15px; background: #fff; border: 1px solid #dbe2e7; border-radius: 7px; font-size: 14px; line-height: 1.5; counter-increment: pipeline; }
 .portfolio-review ol li::before { content: counter(pipeline, decimal-leading-zero); position: absolute; top: 10px; left: 14px; color: #a7510c; font-size: 12px; font-weight: 700; }
 .portfolio-review-note { color: #6a747c; font-size: 13px; }
 .portfolio-stack ul { display: flex; gap: 10px 26px; flex-wrap: wrap; list-style: none; padding: 0 !important; }
 .portfolio-stack li { margin: 0 !important; font-weight: 600; }
+
+.page-content-area:has(.portfolio-index, .portfolio-detail) { background: #fff; }
+.portfolio-roles { margin-top: 20px; }
+.portfolio-group-title { margin: 34px 0 6px !important; font-size: 15px; color: #52606c !important; letter-spacing: 0.02em; }
+.portfolio-why p { max-width: 85ch; margin: 0; line-height: 1.7; }
+.portfolio-solved-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.portfolio-solved-list article { padding: 16px 18px; border: 1px solid #dbe2e7; border-radius: 9px; background: #fff; break-inside: avoid; }
+.portfolio-solved-list h3 { margin: 0 0 8px; font-size: 15px; color: #244b70; }
+.portfolio-solved-list p { margin: 0 0 6px; line-height: 1.65; font-size: 14.5px; }
+.portfolio-solved-list p:last-child { margin-bottom: 0; }
+.portfolio-solved-list b { margin-right: 4px; color: #1d2934; }
+
+.home-all-posts { display: inline-block; margin-top: 18px; color: #244b70; font-weight: 700; text-underline-offset: 3px; }
+.page-content.home-preview { max-width: none; word-break: keep-all; overflow-wrap: break-word; }
+.home-intro { padding: 4px 0 30px; border-bottom: 1px solid #dbe2e7; }
+.home-intro-role { margin: 0 0 8px; color: #244b70; font-size: 15px; font-weight: 700; }
+.home-intro-summary { margin: 0; font-size: 18px; line-height: 1.75; color: #26313b; }
+.page-content .home-intro .home-intro-summary { margin: 0; }
+.home-section { margin-top: 36px; }
+.home-section-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 14px; }
+.home-section-head .posts-heading { margin: 0; }
+.home-section-head .home-all-posts { margin-top: 0; }
+.home-projects,
+.home-preview .posts-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+/* 카드 안 줄(제목, 설명, 역할 / 제목, 날짜, 요약, 태그)을 옆 카드와 맞춤 */
+.home-projects li { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 8px; }
+.home-project-link { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 8px; padding: 20px 22px; border: 1px solid #dbe2e7; border-radius: 10px; background: #fff; color: #26313b; text-decoration: none; }
+.home-project-link:hover { border-color: #244b70; }
+.home-project-link:hover .home-project-title { color: #244b70; text-decoration: underline; }
+.home-project-link:focus-visible { outline: 3px solid #e2a82f; outline-offset: 2px; }
+.home-project-title { font-size: 19px; font-weight: 700; }
+.home-project-lead { font-size: 15px; line-height: 1.6; }
+.home-project-role { font-size: 13.5px; font-weight: 600; color: #52606c; }
+.home-preview .posts-item { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 6px; padding: 18px 20px; border: 1px solid #dbe2e7; border-radius: 10px; background: #fff; }
+.home-preview .posts-item > * { margin: 0; }
+.home-preview .posts-item:last-child { border-bottom: 1px solid #dbe2e7; }
+@media (max-width: 1000px) {
+    .home-projects,
+    .home-preview .posts-list { grid-template-columns: 1fr; }
+}
 
 @media (max-width: 760px) {
     .app-container { display: block; }
@@ -299,6 +335,7 @@ body {
     .portfolio-review ol { grid-template-columns: 1fr 1fr; }
     .portfolio-review-heading { display: block; }
     .portfolio-story-grid { grid-template-columns: 1fr; }
+    .portfolio-solved-list { grid-template-columns: 1fr; }
 }
 
 
@@ -350,33 +387,12 @@ body {
     a { color: #000000 !important; text-decoration: none; font-size: inherit !important; }
 
 
-    .print-only { display: block !important; }
     .resume-header { text-align: center; padding-bottom: 5px; margin-bottom: 4px; border-bottom: 1.2px solid #000000; }
     .resume-name { font-size: 15pt; font-weight: 700; margin-bottom: 1px; }
     .resume-title { font-size: 8.5pt; margin-bottom: 2px; color: #000000; }
     .resume-contact { font-size: 8pt; line-height: 1.3; }
 
 
-    .experience-project-item { display: none; }
-    .project-item .project-details > strong:nth-of-type(n + 2),
-    .project-item .project-details > ul:nth-of-type(n + 2) { display: none; }
-    .project-item .project-details.print-roles > strong,
-    .project-item .project-details.print-roles > ul { display: block; }
-
-    .resume-en-web { display: none; }
-    .resume-en-print { display: block; font-size: 10pt; line-height: 1.4; }
-    .resume-en-print-header { text-align: center; margin-bottom: 16px; }
-    .page-content .resume-en-print-header h1 { font-size: 22pt; border: 0; margin: 0 !important; padding: 0; letter-spacing: 0; text-transform: none; }
-    .resume-en-print-header p { margin: 2px 0 !important; }
-    .resume-en-print section { margin-top: 15px; break-inside: avoid; }
-    .page-content .resume-en-print h2 { font-size: 11pt; margin: 0 0 6px !important; padding-bottom: 3px; border-bottom: 1px solid #000; text-transform: uppercase; letter-spacing: 0.03em; }
-    .page-content .resume-en-print h3 { font-size: 10pt; margin: 0 !important; }
-    .resume-en-print p, .resume-en-print li, .resume-en-print span { font-size: 10pt; }
-    .resume-en-print-entry { margin-top: 8px; break-inside: avoid; }
-    .resume-en-print-row { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
-    .resume-en-print-row span { white-space: nowrap; }
-    .resume-en-print ul { margin: 2px 0 0 !important; padding-left: 16px; }
-    .resume-en-print li { margin-bottom: 1px; }
 }
 
 @media print {
@@ -402,6 +418,8 @@ body {
     .portfolio-detail .portfolio-story { break-inside: auto; }
     .portfolio-story-grid { gap: 8px; }
     .portfolio-story-grid article { padding: 9px; break-inside: avoid; }
+    .portfolio-solved-list { gap: 8px; }
+    .portfolio-solved-list article { padding: 9px; }
     .portfolio-story-grid h3 { font-size: 9pt; margin-bottom: 4px; }
     .portfolio-architecture img { max-height: 160px; }
     .portfolio-detail .portfolio-review { break-inside: auto; }
@@ -414,3 +432,37 @@ body {
     .portfolio-review ol li::before { top: 6px; left: 7px; }
     .portfolio-review-heading span { font-size: 8pt; }
 }
+
+.portfolio-index-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+.portfolio-kinds { display: flex; flex-wrap: wrap; gap: 8px; }
+.portfolio-kinds .rs-chip { padding: 9px 16px; font-size: 15px; font-weight: 600; }
+.portfolio-list-item .portfolio-list-desc { margin: 6px 0 0; font-size: 15.5px; line-height: 1.6; color: #26313b; }
+.portfolio-list-meta { margin-top: 10px; }
+.portfolio-list-item .portfolio-list-role { margin: 0; font-size: 14px; font-weight: 600; color: #52606c; }
+.portfolio-list-item .portfolio-list-stack { margin: 3px 0 0; font-size: 13.5px; line-height: 1.55; color: #6b7883; }
+.portfolio-index-top .portfolio-all-download { margin-top: 10px; }
+.portfolio-roles + .portfolio-roles { margin-top: 10px; }
+.portfolio-list-item .portfolio-index-actions { justify-content: flex-end; gap: 12px 28px; }
+.portfolio-index-actions .portfolio-pdf-link { font-weight: 600; color: #52606c; }
+.portfolio-list-item .portfolio-index-actions { flex-shrink: 0; flex-wrap: nowrap; }
+.portfolio-solved-list dl { margin: 0; }
+.portfolio-solved-list dl > div { display: grid; grid-template-columns: 44px 1fr; gap: 8px; padding: 6px 0; border-top: 1px solid #eef1f4; }
+.portfolio-solved-list dl > div:first-child { border-top: 0; padding-top: 0; }
+.portfolio-solved-list dt { font-size: 13px; font-weight: 700; color: #244b70; }
+.portfolio-solved-list dd { margin: 0; font-size: 14.5px; line-height: 1.65; }
+@media print {
+    .portfolio-solved-list dl > div { grid-template-columns: 30px 1fr; gap: 4px; padding: 2px 0; }
+    .portfolio-solved-list dt, .portfolio-solved-list dd { font-size: 8.5pt; }
+}
+.portfolio-others li b { margin-right: 6px; color: #244b70; }
+.portfolio-gallery-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.portfolio-gallery-grid figure { margin: 0; }
+.portfolio-gallery-grid img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 9px; border: 1px solid #dbe2e7; background: #fff; }
+.portfolio-gallery-grid figcaption { margin-top: 6px; font-size: 13.5px; color: #52606c; }
+@media (max-width: 760px) { .portfolio-gallery-grid { grid-template-columns: 1fr; } }
+@media print { .portfolio-gallery-grid img { max-height: 180px; } .portfolio-gallery-grid figcaption { font-size: 8pt; } }
+.portfolio-gallery-note { margin: 10px 0 0; font-size: 13px; color: #687681; }
+.portfolio-see-all { margin-top: 22px; padding: 0; border: 0; background: none; color: #244b70; font: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.portfolio-see-all:focus-visible { outline: 3px solid #e2a82f; outline-offset: 2px; }
+.portfolio-list-titlerow { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+.portfolio-list-titlerow .portfolio-list-period { font-size: 14px; font-weight: 600; color: #7a8692; white-space: nowrap; }

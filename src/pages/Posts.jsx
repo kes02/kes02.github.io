@@ -100,11 +100,6 @@ export default function Posts() {
     return (
         <div className="page-content posts-page">
             <h2 className="posts-heading">{lang === 'en' ? 'Blog' : '블로그'}</h2>
-            <p className="posts-subheading">
-                {lang === 'en'
-                    ? `${state.index.length} posts mirrored from velog.io/@kes02`
-                    : `velog.io/@kes02 의 글 ${state.index.length}편을 그대로 옮겨둡니다.`}
-            </p>
 
             <div className="posts-controls">
                 <input

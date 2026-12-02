@@ -1,47 +1,114 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { useLanguage } from '../i18n/LanguageContext';
-import HomeEn from './HomeEn';
+import resumeProjects from '../data/resumeProjects';
+import resumeBriefs from '../data/resumeBriefs';
+import { roleByKey } from '../data/roles';
+import '../App.css';
+import './posts.css';
+
+const ARCHIVE_BASE = `${process.env.PUBLIC_URL}/velog`;
+const PREVIEW_COUNT = 3;
+
+// 첫 화면: 한 줄 소개 → 대표 프로젝트 3개 → 최근 글 3개
+const defaultRole = roleByKey('default');
+const projectById = new Map(resumeProjects.map((p) => [p.id, p]));
+const featured = defaultRole.featured.map((id) => projectById.get(id)).filter(Boolean);
 
 export default function Home() {
     const { lang } = useLanguage();
-    if (lang === 'en') return <HomeEn />;
+    const [state, setState] = useState({ status: 'loading', posts: [] });
+
+    useEffect(() => {
+        let cancelled = false;
+        fetch(`${ARCHIVE_BASE}/index.json`)
+            .then((response) => {
+                if (!response.ok) throw new Error(`index ${response.status}`);
+                return response.json();
+            })
+            .then((index) => {
+                const posts = [...index].sort((a, b) => b.date.localeCompare(a.date)).slice(0, PREVIEW_COUNT);
+                if (!cancelled) setState({ status: 'ready', posts });
+            })
+            .catch(() => { if (!cancelled) setState({ status: 'error', posts: [] }); });
+        return () => { cancelled = true; };
+    }, []);
+
+    const copy = lang === 'en'
+        ? {
+            label: 'About me',
+            intro: [
+                'I started programming with C in high school and graduated from the Department of Software at Ajou University.',
+                'After 10 months at a startup, I completed the 17th Software Maestro program, where I built BuddyBird, a parrot speech-training app I run for users in 60 countries.',
+                'My favorite quote is Steve Jobs’s “You have to trust that the dots will somehow connect in your future.” Working with Arduino C/C++ in my high school soccer robot club is what let me do well on a Raspberry Pi IoT project in my university System Programming course.',
+                'So C, Python, Java, and even Swift: I am not a picky eater when it comes to languages. I care about open source, and coffee chats are always welcome ☕',
+            ],
+            projects: 'Featured projects', allProjects: 'All projects', title: 'Recent blog posts', all: 'All blog posts', loading: 'Loading…', error: 'Could not load posts.', velog: 'Open velog' }
+        : {
+            label: '소개',
+            intro: [
+                '고등학교 때 C언어로 프로그래밍을 시작해 아주대학교 소프트웨어학과를 졸업했습니다.',
+                '스타트업에서 10개월간 일한 뒤 소프트웨어 마에스트로 17기를 수료했습니다. 이 과정에서 앵무새 말 학습 앱 BuddyBird를 만들어 운영하고 있으며, 60개국 사용자가 쓰고 있습니다.',
+                '좋아하는 말은 스티브 잡스의 "You have to trust that the dots will somehow connect in your future"입니다. 고등학교 축구로봇 동아리에서 아두이노 C/C++을 다뤄 본 덕분에 대학교 시스템 프로그래밍 및 실습 수업의 라즈베리파이 IoT 프로젝트도 잘 해낼 수 있었습니다.',
+                '그래서 C, Python, Java는 물론이고 Swift까지, 언어는 편식하지 않습니다. 오픈소스 기여에 관심이 많고, 커피챗은 언제나 환영입니다 ☕',
+            ],
+            projects: '대표 프로젝트', allProjects: '포트폴리오 전체 보기', title: '최근 블로그 글', all: '전체 블로그 보기', loading: '불러오는 중…', error: '글을 불러오지 못했습니다.', velog: 'velog에서 보기' };
+
     return (
-        <div className="page-content">
-            <h2>정희진 | 개발을 통해 가치를 만드는 소프트웨어 엔지니어</h2>
-            <p>단순 구현을 넘어 비즈니스의 가치를 이해하고, 전체 흐름을 꿰뚫어 보는 <strong>숲을 보는 개발자</strong>를 지향합니다.</p>
-
-            <section className="about-me-section">
-                <h3>자기 소개</h3>
-                <p>
-                    안녕하세요. 무(無)에서 유(有)를 창조하는 개발의 즐거움을 넘어, 사용자가 필요로 하는 가치를 기술로 구현하는 소프트웨어 엔지니어 정희진입니다.
-                    <br/>
-                    교내 비즈니스 모델 아이디어 대회 2년 연속 수상 등을 통해 <strong>기획적 사고와 비즈니스 통찰력</strong>을 키웠으며, 이를 개발 역량과 결합하여 실질적인 문제 해결에 기여하고 있습니다.
-                    <br/>
-                    9개월간의 인턴십과 다양한 프로젝트를 거치며 <strong>Java/Spring Boot 기반의 안정적인 백엔드 구축</strong>, AWS 인프라 운영 및 React.js를 활용한 프론트엔드 개발까지 <strong>폭넓은 실무 감각</strong>을 익혔습니다.
-                </p>
+        <div className="page-content posts-page home-preview">
+            <section className="home-intro">
+                <p className="home-intro-role">{copy.label}</p>
+                {copy.intro.map((line) => <p key={line} className="home-intro-summary">{line}</p>)}
             </section>
 
-            <section className="problem-solving-section">
-                <h3>문제 해결에 강한 실행형 개발자</h3>
-                <p>
-                    저는 직면한 문제를 해결하기 위해 집요하게 파고들어 끝내 기술적으로 구현해내는 실행력을 가졌습니다.
-                    <br/>
-                    인턴십 기간 동안, 사내 업무 효율화를 위해 주도적으로 문제를 정의하고 솔루션을 제안했습니다.
-                    특히 <strong>화면 녹화 웹 모듈</strong>과 <strong>구글 스프레드시트 연동 Mini-CRM 시스템</strong>을 성공적으로 개발 및 도입하여, 반복 업무를 자동화하고 팀의 생산성을 높이는 성과를 거두었습니다.
-                    이 과정을 통해 새로운 기술을 빠르게 습득하여 <strong>비즈니스 임팩트로 연결하는 실무 역량</strong>을 증명했습니다.
-                </p>
+            <section className="home-section">
+                <div className="home-section-head">
+                    <h2 className="posts-heading">{copy.projects}</h2>
+                    <Link className="home-all-posts" to="/portfolio?kind=all">{copy.allProjects} →</Link>
+                </div>
+                <ul className="home-projects">
+                    {featured.map((p) => (
+                        <li key={p.id}>
+                            <Link to={`/portfolio/${p.id}`} className="home-project-link">
+                                <span className="home-project-title">{p[lang].title}</span>
+                                <span className="home-project-lead">{resumeBriefs[p.id]?.[lang]?.lead || p[lang].desc}</span>
+                                <span className="home-project-role">{p[lang].role}</span>
+                            </Link>
+                        </li>
+                    ))}
+                </ul>
             </section>
 
-            <section className="communication-section">
-                <h3>성장과 소통을 중시하는 개발자</h3>
-                <p>
-                    혼자 앞서가는 개발자가 아닌, 팀과 사용자에게 기여하며 <strong>함께 성장하는 가치</strong>를 추구합니다.
-                    <br/>
-                    현업에서 실제 사용자와 직접 소통하며 페인 포인트를 발굴하고 개선하는 과정을 통해, 개발자의 <strong>공감 능력과 커뮤니케이션</strong>이 서비스 품질을 결정짓는 핵심임을 체득했습니다.
-                    또한 탄탄한 CS 기본기를 바탕으로 새로운 언어와 프레임워크를 습득하는 데 유연합니다.
-                    <br/>
-                    이러한 경험과 태도를 바탕으로, 동료와는 원활히 협업하고 사용자에게는 최적의 경험을 제공하는 <strong>같이 일하고 싶은 개발자</strong>가 되겠습니다.
-                </p>
+            <section className="home-section">
+                <div className="home-section-head">
+                    <h2 className="posts-heading">{copy.title}</h2>
+                    <Link className="home-all-posts" to="/posts">{copy.all} →</Link>
+                </div>
+
+                {state.status === 'loading' && <p className="posts-status">{copy.loading}</p>}
+                {state.status === 'error' && (
+                    <p className="posts-status">
+                        {copy.error} <a href="https://velog.io/@kes02/posts" target="_blank" rel="noopener noreferrer">{copy.velog}</a>
+                    </p>
+                )}
+
+                {state.status === 'ready' && (
+                    <ul className="posts-list">
+                        {state.posts.map((post) => (
+                            // 제목, 날짜, 요약, 태그를 항상 4칸으로 둬서 옆 카드와 줄을 맞춤
+                            <li key={post.slug} className="posts-item home-post">
+                                <Link to={`/posts/${post.slug}`} className="posts-item-link">
+                                    <span className="posts-item-title">{post.title}</span>
+                                </Link>
+                                <span className="posts-item-date">{post.date}</span>
+                                <p className="posts-item-summary">{post.summary}</p>
+                                <p className="posts-item-tags">
+                                    {(post.tags || []).map((name) => <span key={name} className="posts-item-tag">#{name}</span>)}
+                                </p>
+                            </li>
+                        ))}
+                    </ul>
+                )}
             </section>
         </div>
     );

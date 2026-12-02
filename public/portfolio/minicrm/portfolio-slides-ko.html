@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>카카오 알림톡 연동 Mini-CRM, Portfolio</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="../portfolio-line.css">
+<style>
+body.minicrm { --line: #2f6fb3; --line-ink: #1f5089; }
+.cover-result { align-self: center; border-top: .08in solid var(--line); padding-top: .3in; }
+.cover-result b { display: block; font-size: 40pt; font-weight: 800; letter-spacing: -.03em; color: var(--line-ink); line-height: 1.1; }
+.cover-result span { display: block; margin-top: .14in; font-size: 15pt; color: #2b3136; line-height: 1.5; }
+</style>
+</head>
+<body class="minicrm">
+<section class="slide cover">
+  <div class="cover-text">
+    <p class="name">Mini-CRM</p>
+    <p class="lead">카카오 알림톡 연동 Mini-CRM</p>
+    <p>구글 스프레드시트를 DB로, Apps Script로 맞춤 HTML 폼과 카카오 알림톡 발송을 만든 저비용 CRM. 회사에서 쓰던 CRM 솔루션을 대체</p>
+    <p class="role">알고리즘랩스 인턴, 기획, 개발</p>
+  </div>
+  <div class="cover-result">
+    <b>하루 5시간 이상<br>→ 2~3시간</b>
+    <span>내부 영업관리팀이 외부 영업 인원을 관리하던 시간<br>반복되는 사내 업무 시간 50% 이상 단축</span>
+  </div>
+  <div class="timeline">
+    <div class="stop"><i></i><b>2024.02</b><span>인턴 시작</span></div>
+    <div class="stop"><i></i><b>2024.06</b><span>Mini-CRM 기획, 개발</span></div>
+    <div class="stop"><i></i><b>2024.08</b><span>도입, 인턴 종료</span></div>
+  </div>
+</section>
+<section class="slide">
+  <p class="eyebrow">Mini-CRM</p>
+  <h1>개발 배경</h1>
+  <div class="pair">
+    <div><h2><span class="tag"><i></i>문제</span>전화로 하는 영업 인원 관리와 복잡한 기존 CRM</h2><ul class="dash"><li>내부 영업관리팀이 외부 영업 인원을 전화로 관리하며 <strong>하루 5시간 이상</strong> 소요</li><li>기존 CRM 시스템은 복잡해 이용량 감소</li><li>CRM 솔루션 5~10곳 조사: 맞춤 폼은 있어도 알림톡 기능은 없음</li></ul></div>
+    <div class="link"></div>
+    <div class="fix"><h2><span class="tag"><i></i>해결</span>0원에 가까운 비용의 폼과 알림톡</h2><ul class="dash"><li>구글 스프레드시트를 DB로, Apps Script로 HTML 폼 구현</li><li>시트 메뉴에서 카카오 알림톡 발송 (영업, 일정, 미팅 알림)</li><li>폼 제출 시 고객 데이터 자동 업데이트</li></ul></div>
+  </div>
+  <div class="pair">
+    <div><h2><span class="tag"><i></i>문제</span>인턴 종료 후 유지보수</h2><ul class="dash"><li>처음 계획한 AWS 서버는 인턴 종료 후 유지보수가 어렵다는 피드백</li></ul></div>
+    <div class="link"></div>
+    <div class="fix"><h2><span class="tag"><i></i>해결</span>개발자가 아니어도 고칠 수 있는 구조</h2><ul class="dash"><li>시트 기반으로 데이터를 눈으로 확인</li><li>Apps Script 파일을 기능별로 분리</li></ul></div>
+  </div>
+</section>
+<section class="slide dense">
+  <p class="eyebrow">Mini-CRM</p>
+  <h1>개발</h1>
+  <div class="cols three">
+    <div><h2>맞춤 HTML 폼</h2><ul class="dash"><li>고객 ID, 브랜치 ID 매핑으로 링크마다 맞춤 정보 제공</li><li>사용자 연령대를 고려해 글자 크기 확대</li></ul></div>
+    <div><h2>고객 데이터 자동 업데이트</h2><ul class="dash"><li>폼 제출 시 고객 ID별로 데이터 업데이트</li><li>제출된 폼을 매번 확인하는 수고 감소</li></ul></div>
+    <div><h2>카카오 알림톡 발송</h2><ul class="dash"><li>시트 메뉴에서 바로 발송</li><li>잠재 고객 영업, 일정 관리, 미팅 알림</li></ul></div>
+  </div>
+  <div class="note-block">
+    <h2>결과</h2>
+    <div>
+      <ul class="dash"><li>영업 인원 관리 시간 <strong>하루 5시간 이상 → 2~3시간</strong>, 반복 업무 50% 이상 단축</li><li>영업팀 평가: 기존 CRM보다 간단하고 직관적이어서 사용하기 편함</li></ul>
+    </div>
+    <h2>사용 기술</h2>
+    <p class="stack-row">Google Apps Script　Google Sheets　HTML　카카오 알림톡 API</p>
+  </div>
+</section>
+</body>
+</html>

@@ -188,8 +188,8 @@ ul.dash strong { font-weight: 800; color: var(--line-ink); }
 .pair { column-gap: 0; padding: 0; margin-bottom: .22in; }
 .pair + .pair { border-top: 0; }
 .pair > div:first-child, .pair > .fix { padding: .22in .28in .26in; border-radius: .08in; }
-.pair > div:first-child { background: #f3f4f5; }
-.pair > .fix { background: color-mix(in srgb, var(--line) 10%, #fff); }
+.pair > div:first-child { background: #fff; border: 1px solid var(--rule); }
+.pair > .fix { background: #fff; border: 1px solid var(--line); }
 .pair .link { align-self: center; margin: 0 .3in 0 .12in; }
 .pair .tag i { display: none; }
 .pair { align-items: stretch; }
