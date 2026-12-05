@@ -7,21 +7,21 @@ const resumeProjects = [
         link: 'https://buddybird.xyz/',
         ko: {
             title: 'BuddyBird - 앵무새 말 학습 앱',
-            role: '3인 팀 팀장, PM, 앱, 백엔드, AI 모델',
+            role: '소프트웨어 마에스트로 17기, 3인 팀 팀장, PM, 앱, 백엔드, AI 모델',
             org: '소프트웨어 마에스트로 17기',
             period: '2026.04 ~ 현재',
             why: '보호자가 집을 비우면 앵무새와의 상호작용 시간이 줄고, 기존 대안은 유튜브, TV 반복 재생이나 일반 홈캠에 머물렀습니다. 보호자 목소리로 단어를 들려주는 학습을 첫 기능으로 정해 2026.06.10 Google Play, App Store에 출시했습니다.',
             result: '누적 다운로드 2,000건, DAU 50명, 60개국 서비스, 판별 모델 논문 2편 수상, PyTorch Day Korea 2026 발표',
-            stack: 'React Native (Expo), WebRTC, Python, FastAPI, Perch 2.0, scikit-learn, AWS (ECS, SQS, S3), Pulumi, EAS, GitHub Actions, Maestro, GA4',
+            stack: 'React Native (Expo), WebRTC, Python, FastAPI, Perch 2.0, AWS (ECS, SQS, S3), Pulumi, EAS, GitHub Actions, Maestro, GA4',
         },
         en: {
             title: 'BuddyBird - Speech training app for parrots',
-            role: 'Team lead of 3, PM, app, backend, AI model',
+            role: 'Software Maestro 17th, team lead of 3, PM, app, backend, AI model',
             org: 'Software Maestro 17th',
             period: 'Apr 2026 – Present',
             why: 'When owners leave home, parrots get less interaction, and the alternatives were looping YouTube/TV or generic home cameras. We chose word training with the owner’s voice as the first feature and launched on Google Play and the App Store on June 10, 2026.',
             result: '2,000 downloads, 50 DAU, 60 countries, 2 award-winning papers on the classifier, PyTorch Day Korea 2026 talk',
-            stack: 'React Native (Expo), WebRTC, Python, FastAPI, Perch 2.0, scikit-learn, AWS (ECS, SQS, S3), Pulumi, EAS, GitHub Actions, Maestro, GA4',
+            stack: 'React Native (Expo), WebRTC, Python, FastAPI, Perch 2.0, AWS (ECS, SQS, S3), Pulumi, EAS, GitHub Actions, Maestro, GA4',
         },
         items: [
             {
@@ -71,7 +71,7 @@ const resumeProjects = [
         sort: 202611.5,
         ko: {
             title: 'BuddyBird API Java 재구현',
-            role: '개인 학습 프로젝트, 백엔드',
+            role: '개인 학습 프로젝트, 1인, 백엔드',
             period: '2026.10 ~ 2026.11',
             why: 'BuddyBird 실서비스 서버는 Python, FastAPI로 운영 중입니다. 같은 모바일 API를 Java와 Spring Boot로 다시 구현하는 개인 학습 저장소를 만들었습니다.',
             result: '',
@@ -79,7 +79,7 @@ const resumeProjects = [
         },
         en: {
             title: 'BuddyBird API reimplemented in Java',
-            role: 'Personal learning project, backend',
+            role: 'Personal learning project, solo, backend',
             period: 'Oct – Nov 2026',
             why: 'The production BuddyBird server runs on Python and FastAPI. I reimplemented the same mobile API in Java and Spring Boot as a personal learning repository.',
             result: '',
@@ -99,7 +99,7 @@ const resumeProjects = [
         link: 'https://github.com/kes02/Pomopet',
         ko: {
             title: 'Pomopet - macOS 메뉴바 포모도로 타이머',
-            role: '개인 프로젝트, 기획, 개발, 배포',
+            role: '개인 프로젝트, 1인, 기획, 개발, 배포',
             period: '2026.06 ~ 2026.08',
             why: '펫을 키우는 포모도로 앱은 많지만 대부분 정해진 고양이, 강아지 중에서 고르는 방식이었습니다. 좋아하는 캐릭터를 직접 올려 메뉴바에서 키우고, 공부하지 않으면 잠드는 방식으로 공부 동기를 만들고 싶었습니다.',
             result: 'v1.7.0까지 배포, Homebrew cask와 DMG로 설치, 무료, 오픈소스',
@@ -107,7 +107,7 @@ const resumeProjects = [
         },
         en: {
             title: 'Pomopet - macOS menu bar Pomodoro timer',
-            role: 'Personal project, planning, development, release',
+            role: 'Personal project, solo, planning, development, release',
             period: 'Jun – Aug 2026',
             why: 'Most pet Pomodoro apps let you pick from built-in cats and dogs. I wanted to raise a character you upload yourself in the menu bar, and have it fall asleep on days you do not study.',
             result: 'Released up to v1.7.0 via Homebrew cask and DMG, free and open source',
@@ -126,7 +126,7 @@ const resumeProjects = [
         sort: 202512,
         ko: {
             title: '기업용 AI Agent workflow 21종',
-            role: '알고리즘랩스 사원, 기획, 개발',
+            role: '알고리즘랩스 사원, 1인, 기획, 개발',
             period: '2025.10 ~ 2025.12',
             why: '노코드 AI 플랫폼 ai-canvas.io에서 B2B 고객이 바로 쓸 수 있는 사내 업무 자동화 템플릿이 필요했습니다. 기업 업무를 요약, Q&A, 생성, 모니터링으로 나눠 21종의 AI Agent workflow를 기획하고 캔버스로 만들었습니다.',
             result: '기업용 템플릿 21종, 템플릿마다 핵심 기능과 기본 템플릿 2단계 구성, 10종은 바로 쓰는 애플리케이션으로 배포',
@@ -134,7 +134,7 @@ const resumeProjects = [
         },
         en: {
             title: '21 AI Agent workflows for businesses',
-            role: 'AlgorithmLabs staff, planning, development',
+            role: 'AlgorithmLabs staff, solo, planning, development',
             period: 'Oct – Dec 2025',
             why: 'ai-canvas.io needed ready-to-use automation templates for B2B customers. I grouped business work into summarizing, Q&A, generation, and monitoring, and planned and built 21 AI Agent workflows as canvases.',
             result: '21 templates, each in core-feature and basic-template versions; 10 deployed as ready-to-use applications',
@@ -152,7 +152,7 @@ const resumeProjects = [
         sort: 202511.5,
         ko: {
             title: '교사용 업무 경감 AI Agent workflow',
-            role: '알고리즘랩스 사원, 기획, 개발',
+            role: '알고리즘랩스 사원, 1인, 기획, 개발',
             period: '2025.09 ~ 2025.12',
             why: '교사가 반복해서 쓰는 문서와 학생, 학부모 관리 업무를 줄이기 위해 학교 업무용 AI Agent workflow를 만들었습니다.',
             result: '교사용 템플릿 17종(템플릿 8종, 업무 경감 9종), 8종을 애플리케이션으로 배포',
@@ -160,7 +160,7 @@ const resumeProjects = [
         },
         en: {
             title: 'AI Agent workflows that lighten teachers’ work',
-            role: 'AlgorithmLabs staff, planning, development',
+            role: 'AlgorithmLabs staff, solo, planning, development',
             period: 'Sep – Dec 2025',
             why: 'Built AI Agent workflows for school work to cut teachers’ repetitive documents and student and parent management.',
             result: '17 teacher templates (8 templates, 9 workload reducers); 8 deployed as applications',
@@ -183,7 +183,7 @@ const resumeProjects = [
         sort: 202511,
         ko: {
             title: '인공지능 공교육 콘텐츠 (AI 실험실 31종)',
-            role: '알고리즘랩스 사원, 기획, 개발',
+            role: '알고리즘랩스 사원, 1인, 기획, 개발',
             period: '2025.10 ~ 2025.12',
             why: '학생들이 AI의 회귀와 분류 개념을 웹 환경에서 직접 실습할 수 있도록, ai-canvas.io 모델과 웹 화면을 결합한 실험실 콘텐츠를 만들었습니다.',
             result: '실험실 31종(초급용, 심화용), 2025년 하반기 교육 컨퍼런스 출품, 1개 시교육청과 수도권 대학교 1곳 교양과목의 공식 교육 도구로 채택',
@@ -191,7 +191,7 @@ const resumeProjects = [
         },
         en: {
             title: 'AI content for public education (31 AI labs)',
-            role: 'AlgorithmLabs staff, planning, development',
+            role: 'AlgorithmLabs staff, solo, planning, development',
             period: 'Oct – Dec 2025',
             why: 'Built lab content that combines ai-canvas.io models with web screens so students can practice regression and classification in the browser.',
             result: '31 labs (beginner and advanced); shown at a 2025 education conference; adopted by a city education office and a university course',
@@ -209,7 +209,7 @@ const resumeProjects = [
         sort: 202510,
         ko: {
             title: '대학 상담 관리 시스템 (상담 채팅과 KPI 대시보드)',
-            role: '알고리즘랩스 사원, 기획, 개발',
+            role: '알고리즘랩스 사원, 1인, 기획, 개발',
             period: '2025.09 ~ 2025.10',
             why: '대학에서 교수와 학생의 상담을 기록하고 상담 목표(KPI)를 관리할 수 있도록, 상담 채팅부터 AI 상담 분석 리포트, 관리자 대시보드까지 이어지는 시스템을 만들었습니다.',
             result: '학생 상담, 교수 상담, 총장 대시보드 3개 화면을 애플리케이션으로 배포',
@@ -217,7 +217,7 @@ const resumeProjects = [
         },
         en: {
             title: 'University counseling system (chat and KPI dashboards)',
-            role: 'AlgorithmLabs staff, planning, development',
+            role: 'AlgorithmLabs staff, solo, planning, development',
             period: 'Sep – Oct 2025',
             why: 'Built a system for a university to record professor-student counseling and manage counseling KPIs, from counseling chat to AI analysis reports and admin dashboards.',
             result: 'Student, professor, and president dashboards deployed as three applications',
@@ -234,7 +234,7 @@ const resumeProjects = [
         sort: 202506,
         ko: {
             title: '소규모 기업을 위한 경량형 CRM',
-            role: '개인 프로젝트, 기획, 디자인, 풀스택',
+            role: '개인 프로젝트, 1인, 기획, 디자인, 풀스택',
             period: '2025.02 ~ 2025.06',
             why: 'Salesforce, HubSpot, monday를 조사해 보니 개인, 소규모(1~5인) 영업팀에는 기능이 많았습니다. 고객사, 담당자, 영업, 접촉 이력, 일정만 담은 경량형 CRM을 만들었습니다.',
             result: '2025 한국컴퓨터종합학술대회(KCC) 발표',
@@ -269,7 +269,7 @@ const resumeProjects = [
         ],
         ko: {
             title: 'js-boj-fetch - 백준 문제 추천, 메일 구독 서비스',
-            role: '개인 프로젝트, 기획, 개발',
+            role: '개인 프로젝트, 1인, 기획, 개발',
             period: '2025.12 ~ 2026.04',
             why: '코테 스터디를 하며 문제를 고르는 데 오래 걸렸고, 스터디원이 어떤 문제를 풀었는지 일일이 확인하기 번거로웠습니다. 백준 아이디만으로 스터디원이 풀지 않은 문제를 조건에 맞게 무작위로 출제하는 웹을 만들고, 이후 메일 구독 기능까지 붙였습니다.',
             result: '백준 서비스 종료 소식과 로그인 502 오류가 이어져 2026.04 서비스 종료',
@@ -277,7 +277,7 @@ const resumeProjects = [
         },
         en: {
             title: 'js-boj-fetch - Baekjoon problem recommender and mail subscription',
-            role: 'Personal project, planning, development',
+            role: 'Personal project, solo, planning, development',
             period: 'Dec 2025 – Apr 2026',
             why: 'Picking problems for my coding-test study took long, and checking who had solved what was tedious. I built a site that randomly picks problems nobody in the group has solved, then added mail subscriptions.',
             result: 'Shut down in Apr 2026 after Baekjoon announced its closure and logins started returning 502',
@@ -297,7 +297,7 @@ const resumeProjects = [
         link: 'https://github.com/kes02/time-mirror',
         ko: {
             title: '플랜핏 - 계획과 실제를 비교하는 PWA',
-            role: '개인 프로젝트, 기획, 개발',
+            role: '개인 프로젝트, 1인, 기획, 개발',
             period: '2026.06',
             why: '친구가 계획 앱을 쓰면서, 처음 세운 계획이 얼마나 지켜졌고 무엇이 바뀌었는지도 기록하고 싶다고 했습니다. 계획을 등록하고 바뀐 계획과 비교하는 웹을 만들었습니다.',
             result: '',
@@ -305,7 +305,7 @@ const resumeProjects = [
         },
         en: {
             title: 'PlanFit - PWA comparing plans with what happened',
-            role: 'Personal project, planning, development',
+            role: 'Personal project, solo, planning, development',
             period: 'Jun 2026',
             why: 'A friend wanted to record how well original plans held and what changed. I built a web app to register plans and compare them with revised ones.',
             result: '',
@@ -327,7 +327,7 @@ const resumeProjects = [
         ],
         ko: {
             title: '랜덤 데이트 - 지하철, 역, 할 일 랜덤 뽑기',
-            role: '개인 프로젝트, 기획, 개발',
+            role: '개인 프로젝트, 1인, 기획, 개발',
             period: '2026.04',
             why: '놀러 갈 곳을 정하기 어렵고, 카카오 사다리타기나 룰렛은 항목을 쓰기 번거롭고 결과를 캡처해 공유하기 피곤했습니다. 노선, 역, 할 일 순서로 고르는 랜덤 데이트 흐름을 웹으로 만들었습니다.',
             result: '',
@@ -335,7 +335,7 @@ const resumeProjects = [
         },
         en: {
             title: 'Random Date - random subway line, station, and activity picker',
-            role: 'Personal project, planning, development',
+            role: 'Personal project, solo, planning, development',
             period: 'Apr 2026',
             why: 'Choosing where to go was hard, and roulette tools were tedious to fill in and share. I built the line, station, activity flow as a web app.',
             result: '',
@@ -351,7 +351,7 @@ const resumeProjects = [
         sort: 202402,
         ko: {
             title: 'GPT API로 엑셀 설명 열 자동 생성',
-            role: '개인 프로젝트, 개발',
+            role: '개인 프로젝트, 1인, 개발',
             period: '2024.02',
             why: '엑셀의 행마다 설명 글을 붙이는 작업을 GPT API로 자동화했습니다.',
             result: '',
@@ -359,7 +359,7 @@ const resumeProjects = [
         },
         en: {
             title: 'Excel description column with the GPT API',
-            role: 'Personal project, development',
+            role: 'Personal project, solo, development',
             period: 'Feb 2024',
             why: 'Automated writing a description for every Excel row with the GPT API.',
             result: '',
@@ -375,7 +375,7 @@ const resumeProjects = [
         link: 'https://github.com/kes02/telegram_bot',
         ko: {
             title: '학교 공지사항 알림 봇',
-            role: '개인 프로젝트, 개발',
+            role: '개인 프로젝트, 1인, 개발',
             period: '2023.02 ~ 2023.07',
             why: '기존 공지 알림 봇은 정해진 시간에 모든 공지를 보내 줘서, 원하는 공지만 알림으로 받고 싶었습니다.',
             result: '',
@@ -383,7 +383,7 @@ const resumeProjects = [
         },
         en: {
             title: 'School notice alert bot',
-            role: 'Personal project, development',
+            role: 'Personal project, solo, development',
             period: 'Feb – Jul 2023',
             why: 'The existing notice bot sent every notice on a schedule; I wanted alerts only for notices I cared about.',
             result: '',
@@ -397,10 +397,10 @@ const resumeProjects = [
     {
         id: 'mini-crm',
         sort: 202408,
-        pdf: { ko: '/portfolio/minicrm/Portfolio_MiniCRM.pdf?v=20261201' },
+        pdf: { ko: '/portfolio/minicrm/Portfolio_MiniCRM.pdf?v=20261205', en: '/portfolio/minicrm/MiniCRM_Portfolio_EN.pdf?v=20261205' },
         ko: {
             title: '카카오 알림톡 연동 Mini-CRM',
-            role: '알고리즘랩스 인턴, 기획, 개발',
+            role: '알고리즘랩스 인턴, 1인, 기획, 개발',
             period: '2024.06 ~ 2024.08',
             why: '내부 영업관리팀은 외부 영업 인원을 전화로 관리하느라 하루 5시간 이상을 썼고, 기존 CRM은 복잡해 이용량이 줄고 있었습니다. 회사에서 쓰던 CRM 솔루션을 대체할 시스템을 맡았습니다.',
             result: '영업 인원 관리 시간 하루 5시간 이상 → 2~3시간 (반복 업무 50% 이상 단축), 영업팀에서 "기존 CRM보다 간단하고 직관적"이라는 평가',
@@ -408,7 +408,7 @@ const resumeProjects = [
         },
         en: {
             title: 'Mini-CRM with KakaoTalk notifications',
-            role: 'AlgorithmLabs intern, planning, development',
+            role: 'AlgorithmLabs intern, solo, planning, development',
             period: 'Jun – Aug 2024',
             why: 'The sales management team spent 5+ hours a day managing field sales staff by phone, and the existing CRM was complex and used less and less. I was asked to build a replacement.',
             result: 'Daily management time cut from 5+ hours to 2–3 hours (50%+ less repetitive work), sales team found it simpler and more intuitive than the old CRM',
@@ -426,7 +426,7 @@ const resumeProjects = [
         sort: 202407,
         ko: {
             title: 'React.js 화면/음성 녹화 모듈 개발',
-            role: '알고리즘랩스 인턴, 프론트엔드',
+            role: '알고리즘랩스 인턴, 1인, 프론트엔드',
             period: '2024.07',
             why: '회사가 사용을 권하던 외부 화면 녹화 서비스에 유료 광고 문제가 있었고, 사용자마다 다른 이슈가 자주 생겨 일일이 대응하기 어려웠습니다. 자사 녹화 모듈로 바꾸는 개발을 맡았습니다.',
             result: '예상 1주 개발을 4일 만에 완료, 개발팀에 인수인계 후 회사 시스템에 반영, 외부 녹화 서비스를 자사 모듈로 교체',
@@ -434,7 +434,7 @@ const resumeProjects = [
         },
         en: {
             title: 'React.js screen and voice recording module',
-            role: 'AlgorithmLabs intern, frontend',
+            role: 'AlgorithmLabs intern, solo, frontend',
             period: 'Jul 2024',
             why: 'The external screen recorder the company recommended showed paid ads and produced different issues for each user, which the company could not handle one by one. I built an in-house replacement.',
             result: 'Finished a one-week estimate in 4 days, handed over to the dev team and shipped in the company system, replacing the external recorder',
@@ -451,7 +451,7 @@ const resumeProjects = [
         sort: 202404,
         ko: {
             title: 'Distrip - 사진으로 찾는 여행지',
-            role: '3인 팀, 백엔드 전담',
+            role: '직접 팀원을 모은 사이드 프로젝트, 3인 팀, 백엔드 전담',
             period: '2024.01 ~ 2024.04',
             why: '여행지를 정하지 못한 사용자가 사진을 넘겨 보며 장소를 발견하고 저장하도록 만든 웹 서비스입니다.',
             result: '',
@@ -459,7 +459,7 @@ const resumeProjects = [
         },
         en: {
             title: 'Distrip - Discover destinations through photos',
-            role: 'Team of 3, sole backend developer',
+            role: 'Side project with a team I recruited, team of 3, sole backend developer',
             period: 'Jan – Apr 2024',
             why: 'A web service where undecided travelers browse photos to discover and save places.',
             result: '',
@@ -475,7 +475,7 @@ const resumeProjects = [
         sort: 202311,
         ko: {
             title: 'Alledin - 나만의 알레르기 비서',
-            role: '4인 팀, 백엔드',
+            role: '아주대학교 파란학기(학생 자기 주도 프로젝트), 4인 팀, 백엔드',
             period: '2023.05 ~ 2023.11',
             why: '업체마다 메뉴별 알레르기 정보가 흩어져 있어, 알레르기가 있는 사람은 업체에 전화하거나 직접 확인해야 했습니다. 내 알레르기 정보를 저장해 두고 메뉴를 고를 때 바로 비교하는 앱을 만들었습니다.',
             result: '',
@@ -483,7 +483,7 @@ const resumeProjects = [
         },
         en: {
             title: 'Alledin - A personal allergy guide',
-            role: 'Team of 4, backend',
+            role: 'Ajou University Paran Semester (student-led project), team of 4, backend',
             period: 'May – Nov 2023',
             why: 'Allergen data per menu was scattered across companies, so people with allergies had to call or check in person. We built an app that saves your allergies and compares them while you choose a menu.',
             result: '',
@@ -540,20 +540,20 @@ const resumeProjects = [
         school: true,
         ko: {
             title: '축구로봇 - 한민고 축구로봇동아리 RAPID',
-            desc: '한국창의코딩대회와 호주 로보컵 오픈(멜버른)에 나갈 축구로봇을 직접 설계, 제작',
+            desc: '한국창의코딩대회와 호주 로보컵 오픈(2018)에 나갈 축구로봇을 직접 설계, 제작',
             role: '동아리 팀, 3D 설계, 회로 설계, 제어 알고리즘',
             period: '2018 ~ 2019',
-            why: '한국창의코딩대회와 호주 로보컵 오픈(멜버른)에 나갈 축구로봇을 직접 설계하고 제작했습니다.',
-            result: '제2회 2018 한국창의코딩대회 축구 오픈+L/W 부문 연구일지상 (국회의원상, 2018.08, 한밭대), 호주 로보컵 오픈(멜버른) 출전',
+            why: '한국창의코딩대회와 호주 로보컵 오픈(2018)에 나갈 축구로봇을 직접 설계하고 제작했습니다.',
+            result: '제2회 2018 한국창의코딩대회 축구 오픈+L/W 부문 연구일지상 (국회의원상, 2018.08, 한밭대), 제3회 2019 한국창의코딩대회 연구일지상 (2019.08, 구리시), 호주 로보컵 오픈(2018) 출전',
             stack: 'C/C++ (Arduino), Arduino IDE, Autodesk 3D 설계, 회로(PCB) 설계',
         },
         en: {
             title: 'Soccer robot - Hanmin High School robot club RAPID',
-            desc: 'A soccer robot designed and built for the Korea Creative Coding Contest and RoboCup Junior Australia Open (Melbourne)',
+            desc: 'A soccer robot designed and built for the Korea Creative Coding Contest and RoboCup Junior Australia Open (2018)',
             role: 'Club team, 3D design, circuit design, control',
             period: '2018 – 2019',
-            why: 'Designed and built a soccer robot for the Korea Creative Coding Contest and RoboCup Junior Australia Open (Melbourne).',
-            result: 'Research journal award (The Best Research Award), Soccer Open+L/W, 2nd Korea Creative Coding Contest (National Assembly member’s award, Aug 2018, Hanbat Univ.), competed at RoboCup Junior Australia Open (Melbourne)',
+            why: 'Designed and built a soccer robot for the Korea Creative Coding Contest and RoboCup Junior Australia Open (2018).',
+            result: 'Research journal award (The Best Research Award), Soccer Open+L/W, 2nd Korea Creative Coding Contest (National Assembly member’s award, Aug 2018, Hanbat Univ.), research journal award, 3rd Korea Creative Coding Contest (Aug 2019, Guri), competed at RoboCup Junior Australia Open (2018)',
             stack: 'C/C++ (Arduino), Arduino IDE, Autodesk 3D design, circuit (PCB) design',
         },
         items: [
@@ -645,8 +645,17 @@ export function orderProjects(list, role) {
     return { featured: picked.slice(0, featuredCount), rest: picked.slice(featuredCount) };
 }
 
-// 고른 직무와 맞는 항목을 앞으로 보낸다. 기본 직무는 적은 순서를 유지한다.
-export function orderItems(items, roleKey) {
-    if (roleKey === 'default') return items;
-    return [...items].sort((a, b) => Number(b.roles.includes(roleKey)) - Number(a.roles.includes(roleKey)));
+// 직무의 areas 순서(기획, 개발, PM 등)로 항목을 다시 늘어놓는다. 같은 순위면 직무 태그가 맞는 항목, 그다음 적은 순서.
+// 기본 직무는 적은 순서를 유지한다. '단독 기획', '마케팅, 분석'처럼 여러 말이 붙은 area는 가장 앞선 말로 순위를 정한다.
+export function orderItems(items, role) {
+    if (!role.areas) return items;
+    const rank = (item) => {
+        const area = item.area?.ko || item.ko?.area || '';
+        const ranks = role.areas.map((name, i) => (area.includes(name) ? i : Infinity));
+        return Math.min(role.areas.length, ...ranks);
+    };
+    return items
+        .map((item, index) => ({ item, index, rank: rank(item), tagged: item.roles?.includes(role.key) ? 0 : 1 }))
+        .sort((a, b) => a.rank - b.rank || a.tagged - b.tagged || a.index - b.index)
+        .map(({ item }) => item);
 }

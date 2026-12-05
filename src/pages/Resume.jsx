@@ -10,21 +10,28 @@ import resumeBriefs from '../data/resumeBriefs';
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' };
 
-function FeaturedProject({ project, lang, roleKey, labels, limit = 5 }) {
+function FeaturedProject({ project, lang, role, labels, limit = 5 }) {
     const c = project[lang];
     const brief = resumeBriefs[project.id];
-    const bullets = orderItems(brief.bullets, roleKey).slice(0, limit);
+    const bullets = orderItems(brief.bullets, role).slice(0, limit);
     return (
         <article className="rs-project">
             <header className="rs-project-head">
                 <h3>
-                    {c.title}<span className="rs-project-role"> | {c.role}</span>
+                    {c.title}
+                    {brief[lang].team && <span className="rs-project-role"> | {brief[lang].team}</span>}
                     <Link className="rs-link no-print" to={`/portfolio/${project.id}`}>{labels.more} →</Link>
                 </h3>
                 <span className="rs-period">{c.period}</span>
             </header>
             <p className="rs-lead">{brief[lang].lead || brief[lang].line}</p>
-            {bullets.length > 0 && <ul className="rs-items">{bullets.map((b) => <li key={b.ko}>{b[lang]}</li>)}</ul>}
+            {bullets.length > 0 && (
+                <ul className="rs-items">
+                    {bullets.map((b) => (
+                        <li key={b.ko}>{b.area && <><b className="rs-bullet-role">{b.area[lang]}</b>: </>}{b[lang]}</li>
+                    ))}
+                </ul>
+            )}
             <p className="rs-stack rs-print-hide"><b>{labels.stack}</b> {c.stack}</p>
         </article>
     );
@@ -141,17 +148,25 @@ export default function Resume() {
                 </p>
             </header>
 
-            <section className="rs-section rs-summary">
-                <p>{role.summary[lang]}</p>
-                <p className="rs-skill-line"><b>{d.labels.skills}</b> {role.skills}</p>
+            {/* 1장: 기술과 대표 프로젝트 */}
+            {role.summary?.[lang] && (
+                <section className="rs-section rs-summary">
+                    <p>{role.summary[lang]}</p>
+                </section>
+            )}
+
+            <section className="rs-section">
+                <h2>{d.labels.skills}</h2>
+                <p className="rs-skill-line">{role.skills}</p>
             </section>
 
             <section className="rs-section">
                 <h2>{s.featured}</h2>
-                {featured.map((p) => <FeaturedProject key={p.id} project={p} lang={lang} roleKey={role.key} labels={d.labels} />)}
+                {featured.map((p) => <FeaturedProject key={p.id} project={p} lang={lang} role={role} labels={d.labels} limit={role.bullets || 5} />)}
             </section>
 
-            <section className="rs-section">
+            {/* 2장부터: 경력, 그 밖의 프로젝트, 수상, 학력 */}
+            <section className="rs-section rs-page-start">
                 <h2>{s.experience}</h2>
                 <ul className="rs-list">
                     {d.experience.map((e) => (
@@ -163,9 +178,9 @@ export default function Resume() {
                 </ul>
             </section>
 
-            <section className="rs-section rs-page-break">
+            <section className="rs-section">
                 <h2>{s.projects}</h2>
-                {projects.map((p) => <FeaturedProject key={p.id} project={p} lang={lang} roleKey={role.key} labels={d.labels} limit={99} />)}
+                {projects.map((p) => <FeaturedProject key={p.id} project={p} lang={lang} role={role} labels={d.labels} limit={99} />)}
             </section>
 
             <section className="rs-section">

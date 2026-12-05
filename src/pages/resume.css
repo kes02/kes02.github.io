@@ -1,4 +1,4 @@
-.resume { max-width: 900px; margin: 0 auto; color: #26313b; }
+.resume { max-width: 900px; margin: 0 auto; color: #26313b; word-break: keep-all; overflow-wrap: break-word; }
 
 .rs-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 20px; margin-bottom: 22px; }
 .rs-toolbar .print-button { margin: 0; }
@@ -171,3 +171,40 @@
 .page-content .rs-summary .rs-skill-line { margin-top: 8px; font-size: 14.5px; color: #3b4853; }
 .rs-skill-line b { margin-right: 6px; color: #1d2934; }
 @media print { .page-content .rs-summary .rs-skill-line { margin-top: 3px !important; font-size: 9.5pt !important; color: #000; } }
+
+/* 본문 11pt (화면, 인쇄 공통) */
+.page-content .rs-lead, .rs-items li, .page-content .rs-why, .page-content .rs-result, .page-content .rs-stack,
+.rs-list li, .page-content .rs-inline, .page-content .rs-os-head, .rs-links li, .rs-inline-list li,
+.page-content .rs-summary p, .page-content .rs-summary .rs-skill-line { font-size: 11pt; }
+.page-content .rs-project-head h3 { font-size: 12.5pt; }
+.page-content .rs-section > h2 { font-size: 14pt; }
+.rs-period { font-size: 10pt; }
+@media print {
+    .resume { font-size: 11pt; }
+    .page-content .rs-name { font-size: 22pt !important; }
+    .page-content .rs-title { font-size: 12pt !important; }
+    .page-content .rs-contact { font-size: 10.5pt !important; }
+    .page-content .rs-lead, .rs-items li, .page-content .rs-why, .page-content .rs-result, .page-content .rs-stack,
+    .rs-list li, .page-content .rs-inline, .page-content .rs-os-head, .rs-links li, .rs-inline-list li,
+    .page-content .rs-summary p, .page-content .rs-summary .rs-skill-line { font-size: 11pt !important; line-height: 1.45 !important; }
+    .page-content .rs-project-head h3 { font-size: 12pt !important; }
+    .page-content .rs-section > h2 { font-size: 13pt !important; }
+    .rs-period { font-size: 10pt !important; }
+}
+
+/* bullet: 역할: 문제 → 해결 */
+.rs-bullet-role { color: #1d2934; }
+
+/* 1장: 기술과 대표 프로젝트 / 2장부터: 그 밖의 내용 */
+@media print {
+    .rs-page-start { break-before: page; }
+    .page-content .rs-section.rs-page-start > h2 { margin-top: 0 !important; }
+}
+
+/* 기술: 제목과 밑줄 아래 한 줄 */
+.page-content .rs-section > .rs-skill-line { margin: 0; font-size: 11pt; line-height: 1.6; color: #26313b; }
+@media print { .page-content .rs-section > .rs-skill-line { font-size: 11pt !important; line-height: 1.45 !important; color: #000; } }
+
+/* 프로젝트 제목 옆: 소속과 인원 */
+.page-content .rs-project-head h3 .rs-project-role { font-size: 11pt; font-weight: 500; color: #52606c; }
+@media print { .page-content .rs-project-head h3 .rs-project-role { font-size: 10pt !important; color: #333; } }

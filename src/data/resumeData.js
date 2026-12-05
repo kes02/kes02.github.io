@@ -36,6 +36,7 @@ const resumeData = {
             '아주대학교 2023-2 소프트웨어 창업아이디어 경진대회 최우수상 (2023.12)',
             '아주대학교 2023-1 소프트웨어 창업아이디어 경진대회 최우수상 (2023.05)',
             '2018학년도 수학소프트웨어대회 은상(3위), 한민고등학교 (2018.12)',
+            { text: '제3회 2019 한국창의코딩대회 연구일지상, 한국로보컵협회 주최, 구리시, RAPID (2019.08)' },
             { text: '제2회 2018 한국창의코딩대회 축구 오픈+L/W 부문 연구일지상(The Best Research Award), 국회의원상, 한국로보컵협회 주최, 한밭대, RAPID (2018.08)', href: 'https://www.irobotnews.com/news/articleView.html?idxno=14728' },
         ],
         papers: [
@@ -51,11 +52,11 @@ const resumeData = {
             { title: 'SW 봉사동아리 SWEAT', period: '2021.09 ~ 2021.12', detail: '수원시 매탄초 5학년 대상 블록 코딩 강사' },
             { title: '아주히든챔피언 학생발굴단 8기', period: '2021.07 ~ 2021.09', detail: '5인 팀으로 중견, 강소기업을 발굴해 학생들에게 취업 정보를 전달하는 산학협력 프로젝트' },
             { title: '한민고 컴퓨터 동아리 CPS 기장', period: '2018 ~ 2021', detail: '' },
-            { title: '한민고 축구로봇동아리 RAPID', period: '2018 ~ 2019', detail: '제2회 2018 한국창의코딩대회 연구일지상 (2018.08, 한밭대), 호주 로보컵 오픈(멜버른) 출전' },
+            { title: '한민고 축구로봇동아리 RAPID', period: '2018 ~ 2019', detail: '한국창의코딩대회 연구일지상 2회 (2018.08 한밭대, 2019.08 구리시), 호주 로보컵 오픈(2018) 출전' },
         ],
         certs: ['정보보안기사 필기 합격 (2026.02)', '정보처리기사 (2025.12)', 'SQLD (2024.12)', 'ADsP (2024.11)'],
         education: [
-            { school: '아주대학교 소프트웨어학과', detail: 'Software and Computer Engineering 전공', period: '2021.03 ~ 2026.08' },
+            { school: '아주대학교', detail: '소프트웨어 및 컴퓨터공학(심화과정) 졸업', period: '2021.03 ~ 2026.08' },
             { school: 'AI중점학교 한민고등학교', detail: '이과 (정보교과 심화 트랙)', period: '2018.03 ~ 2021.02' },
         ],
         openSource: {
@@ -107,6 +108,7 @@ const resumeData = {
             'Grand Prize, Ajou University SW Startup Idea Competition 2023-2 (Dec 2023)',
             'Grand Prize, Ajou University SW Startup Idea Competition 2023-1 (May 2023)',
             'Silver Prize (3rd place), Math Software Competition, Hanmin High School (Dec 2018)',
+            { text: 'The Best Research Award (research journal), 3rd Korea Creative Coding Contest 2019, hosted by RoboCup Korea, Guri, RAPID (Aug 2019)' },
             { text: 'The Best Research Award (research journal), Soccer Open+L/W, 2nd Korea Creative Coding Contest 2018, National Assembly member’s award, hosted by RoboCup Korea, RAPID (Aug 2018)', href: 'https://www.irobotnews.com/news/articleView.html?idxno=14728' },
         ],
         papers: [
@@ -122,11 +124,11 @@ const resumeData = {
             { title: 'SW volunteer club SWEAT', period: 'Sep – Dec 2021', detail: 'Block-coding instructor for 5th graders, Maetan Elementary, Suwon' },
             { title: 'Ajou Hidden Champion scouts, 8th', period: 'Jul – Sep 2021', detail: 'Five-person team that found strong mid-sized companies and shared job information with students' },
             { title: 'Captain, CPS computer club, Hanmin HS', period: '2018 – 2021', detail: '' },
-            { title: 'RAPID soccer robot club, Hanmin HS', period: '2018 – 2019', detail: 'Research journal award, 2nd Korea Creative Coding Contest (Aug 2018, Hanbat Univ.); competed at RoboCup Junior Australia Open (Melbourne)' },
+            { title: 'RAPID soccer robot club, Hanmin HS', period: '2018 – 2019', detail: 'Research journal award twice, Korea Creative Coding Contest (Aug 2018, Hanbat Univ.; Aug 2019, Guri); competed at RoboCup Junior Australia Open (2018)' },
         ],
         certs: ['Information Security Engineer, written exam passed (Feb 2026)', 'Engineer Information Processing (Dec 2025)', 'SQLD (Dec 2024)', 'ADsP (Nov 2024)'],
         education: [
-            { school: 'Ajou University', detail: 'B.S. in Software and Computer Engineering', period: 'Mar 2021 – Aug 2026' },
+            { school: 'Ajou University', detail: 'B.S. in Software and Computer Engineering (Advanced Track)', period: 'Mar 2021 – Aug 2026' },
             { school: 'Hanmin High School (AI-focused school)', detail: 'Science track (Advanced Informatics)', period: 'Mar 2018 – Feb 2021' },
         ],
         openSource: {

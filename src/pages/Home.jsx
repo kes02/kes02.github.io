@@ -38,7 +38,7 @@ export default function Home() {
         ? {
             label: 'About me',
             intro: [
-                'I started programming with C in high school and graduated from the Department of Software at Ajou University.',
+                'I started programming with C in high school and graduated from Ajou University in Software and Computer Engineering (Advanced Track).',
                 'After 10 months at a startup, I completed the 17th Software Maestro program, where I built BuddyBird, a parrot speech-training app I run for users in 60 countries.',
                 'My favorite quote is Steve Jobs’s “You have to trust that the dots will somehow connect in your future.” Working with Arduino C/C++ in my high school soccer robot club is what let me do well on a Raspberry Pi IoT project in my university System Programming course.',
                 'So C, Python, Java, and even Swift: I am not a picky eater when it comes to languages. I care about open source, and coffee chats are always welcome ☕',
@@ -47,7 +47,7 @@ export default function Home() {
         : {
             label: '소개',
             intro: [
-                '고등학교 때 C언어로 프로그래밍을 시작해 아주대학교 소프트웨어학과를 졸업했습니다.',
+                '고등학교 때 C언어로 프로그래밍을 시작해 아주대학교 소프트웨어 및 컴퓨터공학(심화과정)으로 졸업했습니다.',
                 '스타트업에서 10개월간 일한 뒤 소프트웨어 마에스트로 17기를 수료했습니다. 이 과정에서 앵무새 말 학습 앱 BuddyBird를 만들어 운영하고 있으며, 60개국 사용자가 쓰고 있습니다.',
                 '좋아하는 말은 스티브 잡스의 "You have to trust that the dots will somehow connect in your future"입니다. 고등학교 축구로봇 동아리에서 아두이노 C/C++을 다뤄 본 덕분에 대학교 시스템 프로그래밍 및 실습 수업의 라즈베리파이 IoT 프로젝트도 잘 해낼 수 있었습니다.',
                 '그래서 C, Python, Java는 물론이고 Swift까지, 언어는 편식하지 않습니다. 오픈소스 기여에 관심이 많고, 커피챗은 언제나 환영입니다 ☕',
