@@ -9,12 +9,11 @@ body {
   overflow-wrap: break-word;
   -webkit-print-color-adjust: exact;
   print-color-adjust: exact;
-  --line: #ef7c1c;
-  --line-ink: #b35400;
+  --line: #8f979e;
+  --line-ink: #2b3136;
   --rule: #dfe3e6;
   --muted: #5b646c;
 }
-body.alledin { --line: #00a28a; --line-ink: #00715f; }
 ::selection { background: var(--line); color: #fff; }
 
 .slide {

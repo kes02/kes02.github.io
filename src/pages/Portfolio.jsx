@@ -102,7 +102,7 @@ export default function Portfolio() {
                             );
                         })}
                     </div>
-                    <a className="portfolio-all-download" href={lang === 'en' ? '/portfolio/RepresentativePortfolio_EN.pdf?v=20261201' : '/portfolio/RepresentativePortfolio.pdf?v=20261201'} download>{copy.all} ↓</a>
+                    <a className="portfolio-all-download" href={lang === 'en' ? '/portfolio/RepresentativePortfolio_EN.pdf?v=20261205' : '/portfolio/RepresentativePortfolio.pdf?v=20261205'} download>{copy.all} ↓</a>
                 </div>
                 <div className="rs-roles portfolio-roles" role="group" aria-label={copy.viewAs}>
                     <span className="rs-roles-label">{copy.viewAs}</span>

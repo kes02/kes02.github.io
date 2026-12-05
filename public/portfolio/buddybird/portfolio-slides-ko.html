@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<title>BuddyBird · Portfolio</title>
+<title>BuddyBird Portfolio</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <link rel="stylesheet" href="../portfolio-line.css">
 </head>
@@ -10,13 +10,13 @@
 <section class="slide cover">
   <div class="cover-text">
     <p class="name">BuddyBird</p>
-    <p>보호자 목소리로 단어를 반복해 들려주고, 앵무새가 낸 소리를 기록하는 모바일 앱. Google Play·App Store 출시 및 운영 중</p>
-    <p class="role">3인 팀 팀장 · PM · 개발 · AI Agent Coding</p>
+    <p>보호자 목소리로 단어를 반복해 들려주고, 앵무새가 낸 소리를 기록하는 모바일 앱. Google Play, App Store 출시 및 운영 중</p>
+    <p class="role">소프트웨어 마에스트로 17기, 3인 팀 팀장, PM, 개발, AI Agent Coding</p>
   </div>
   <img src="cover-ko.png" alt="BuddyBird 앱 소개 이미지">
   <div class="timeline">
     <div class="stop"><i></i><b>2026.04</b><span>개발 시작</span></div>
-    <div class="stop"><i></i><b>2026.06.10</b><span>Google Play·App Store 출시</span></div>
+    <div class="stop"><i></i><b>2026.06.10</b><span>Google Play, App Store 출시</span></div>
     <div class="stop"><i></i><b>2026.11</b><span>누적 다운로드 약 2,000건<br>DAU 50~60명</span></div>
   </div>
 </section>
@@ -24,9 +24,9 @@
   <p class="eyebrow">BuddyBird</p>
   <h1>개발 배경</h1>
   <div class="pair">
-    <div><h2><span class="tag"><i></i>문제</span>보호자 부재 중 앵무새의 스트레스 관리 어려움</h2><ul class="dash"><li>보호자 외출 시 앵무새와의 상호작용 시간 감소</li><li>보호자 외출 시 유튜브·TV 반복 재생으로 대체</li><li>일반 홈캠으로는 앵무새 이상 상황의 즉시 파악 한계</li></ul></div>
+    <div><h2><span class="tag"><i></i>문제</span>보호자 부재 중 앵무새의 스트레스 관리 어려움</h2><ul class="dash"><li>보호자 외출 시 앵무새와의 상호작용 시간 감소</li><li>보호자 외출 시 유튜브, TV 반복 재생으로 대체</li><li>일반 홈캠으로는 앵무새 이상 상황의 즉시 파악 한계</li></ul></div>
     <div class="link"></div>
-    <div class="fix"><h2><span class="tag"><i></i>해결</span>보호자 목소리와 펫캠을 통한 안심 외출 지원</h2><ul class="dash"><li>보호자 목소리로 녹음한 단어 학습과 동시에 보호자 목소리를 통한 앵무새 안정</li><li>원격 펫캠을 통한 앵무새 상태 확인</li><li><strong>2026.06.10</strong> Google Play·App Store 출시</li></ul></div>
+    <div class="fix"><h2><span class="tag"><i></i>해결</span>보호자 목소리와 펫캠을 통한 안심 외출 지원</h2><ul class="dash"><li>보호자 목소리로 녹음한 단어 학습과 동시에 보호자 목소리를 통한 앵무새 안정</li><li>원격 펫캠을 통한 앵무새 상태 확인</li><li><strong>2026.06.10</strong> Google Play, App Store 출시</li></ul></div>
   </div>
 </section>
 <section class="slide dense">
@@ -34,21 +34,21 @@
   <h1>개발</h1>
   <div class="cols three">
     <div><h2>앵무새 단어 학습</h2><ul class="dash"><li>단어 반복 재생, 보호자 목소리 녹음</li><li>백그라운드 재생, 잠금 화면 제어</li></ul></div>
-    <div><h2>앵무새 발화 구간 기록</h2><ul class="dash"><li>발화 구간 탐지</li><li>사람 목소리·잡음과 앵무새 소리를 구분해 학습 결과에 연결</li></ul></div>
+    <div><h2>앵무새 발화 구간 기록</h2><ul class="dash"><li>발화 구간 탐지</li><li>사람 목소리, 잡음과 앵무새 소리를 구분해 학습 결과에 연결</li></ul></div>
     <div><h2>원격 펫캠</h2><ul class="dash"><li>WebRTC Viewer 구현</li><li>Cloudflare Realtime STUN/TURN으로 다른 네트워크의 기기 연결</li></ul></div>
   </div>
   <div class="pair">
     <div><h2><span class="tag"><i></i>문제</span>앱 재생음의 앵무새 소리 오인</h2><ul class="dash"><li>앱이 재생한 단어가 마이크로 다시 들어와 앵무새 발화로 잘못 기록될 가능성</li></ul></div>
     <div class="link"></div>
-    <div class="fix"><h2><span class="tag"><i></i>해결</span>발화 구간 분리와 에코 제거</h2><ul class="dash"><li>Silero VAD로 발화 구간 분리</li><li>iOS·Android 하드웨어 AEC와 WebRTC AEC3로 재생음 제거</li></ul></div>
+    <div class="fix"><h2><span class="tag"><i></i>해결</span>발화 구간 분리와 에코 제거</h2><ul class="dash"><li>Silero VAD로 발화 구간 분리</li><li>iOS, Android 하드웨어 AEC와 WebRTC AEC3로 재생음 제거</li></ul></div>
   </div>
   <div class="note-block">
     <h2>맡은 역할</h2>
     <div>
-      <ul class="dash"><li><b>팀장·PM</b> 3인 팀의 프로젝트 진행 관리</li><li><b>마케팅</b> 팔로워 <strong>1,000명</strong>이 넘는 채널 운영</li><li><b>앱·서버</b> React Native(Expo)로 학습 세션·오디오 경로·WebRTC Viewer 개발, FastAPI 판정 서버 연결</li><li><b>자동화</b> EAS·GitHub Actions·Maestro로 배포·테스트 자동화</li></ul>
+      <ul class="dash"><li><b>팀장, PM</b> 3인 팀의 프로젝트 진행 관리</li><li><b>마케팅</b> 팔로워 <strong>1,000명</strong>이 넘는 채널 운영</li><li><b>앱, 서버</b> React Native(Expo)로 학습 세션, 오디오 경로, WebRTC Viewer 개발, FastAPI 판정 서버 연결</li><li><b>자동화</b> EAS, GitHub Actions, Maestro로 배포, 테스트 자동화</li></ul>
     </div>
     <h2>사용 기술</h2>
-    <p class="stack-row">React Native · Expo　WebRTC　Python · FastAPI　AWS SQS · Lambda　EAS · GitHub Actions · Maestro</p>
+    <p class="stack-row">React Native (Expo)　WebRTC　Python (FastAPI)　AWS (SQS, Lambda)　EAS, GitHub Actions, Maestro</p>
   </div>
 </section>
 <section class="slide">
@@ -57,7 +57,7 @@
   <div class="pair">
     <div><h2><span class="tag"><i></i>문제</span>모사 판정 모델의 현저히 낮은 정확도</h2><ul class="dash"><li>모사 판정 모델의 <strong>정확도 30% 미만</strong></li><li>데이터 수집의 어려움</li><li>수집한 <strong>약 16만 건</strong>을 사람이 직접 듣고 라벨링하는 부담</li></ul></div>
     <div class="link"></div>
-    <div class="fix"><h2><span class="tag"><i></i>해결</span>모사 판정 파이프라인 앞단의 앵무새 소리 분류 모델 개발</h2><ul class="dash"><li>앵무새 소리를 구분하는 모델이 먼저 필요하다고 판단</li><li>코뉴어·퀘이커를 번갈아 학습·평가하는 Leave-One-Bird-Out 검증으로 <strong>Perch 2.0</strong> 선택</li></ul></div>
+    <div class="fix"><h2><span class="tag"><i></i>해결</span>모사 판정 파이프라인 앞단의 앵무새 소리 분류 모델 개발</h2><ul class="dash"><li>앵무새 소리를 구분하는 모델이 먼저 필요하다고 판단</li><li>코뉴어, 퀘이커를 번갈아 학습, 평가하는 Leave-One-Bird-Out 검증으로 <strong>Perch 2.0</strong> 선택</li></ul></div>
   </div>
   <div class="steps" style="margin-top:.35in">
     <div><h2>데이터 수집</h2><ul class="dash"><li>동의한 학습 녹음만 익명으로 수집</li></ul></div>
@@ -77,23 +77,23 @@
   <div class="pair">
     <div><h2><span class="tag"><i></i>문제 2</span>일부 E2E 플로우의 간헐적 실패</h2><ul class="dash"><li>google_apis 에뮬레이터 이미지에서 Firebase 초기화로 부팅 지연</li></ul></div>
     <div class="link"></div>
-    <div class="fix"><h2><span class="tag"><i></i>해결</span>기본 AOSP 이미지로 변경</h2><ul class="dash"><li>E2E는 화면·절차만 확인해 Firebase 불필요</li><li>통과 플로우 <strong>5개 중 3개 → 5개</strong></li></ul></div>
+    <div class="fix"><h2><span class="tag"><i></i>해결</span>기본 AOSP 이미지로 변경</h2><ul class="dash"><li>E2E는 화면, 절차만 확인해 Firebase 불필요</li><li>통과 플로우 <strong>5개 중 3개 → 5개</strong></li></ul></div>
   </div>
   <div class="steps" style="margin-top:.2in">
     <div><h2>시나리오 정의</h2><ul class="dash"><li>출시 전 기능 시나리오 직접 정의</li></ul></div>
     <div><h2>자동 테스트</h2><ul class="dash"><li>Android 에뮬레이터에서 PR 머지 전 Maestro 자동 실행</li></ul></div>
     <div><h2>버그 리포트</h2><ul class="dash"><li>티켓 스킬로 동일 티켓 여부 확인 후 버그 등록</li></ul></div>
-    <div><h2>사용자 문의 대응</h2><ul class="dash"><li>문의 기반 실서비스 버그 재현·수정</li></ul></div>
+    <div><h2>사용자 문의 대응</h2><ul class="dash"><li>문의 기반 실서비스 버그 재현, 수정</li></ul></div>
   </div>
 </section>
 <section class="slide">
   <p class="eyebrow">BuddyBird</p>
   <h1>AI Coding</h1>
-  <div class="lead-row"><h2>PRD·Spec 작성과 검토</h2><ul class="dash"><li>AI 에이전트로 PRD와 Spec을 작성하고 검토</li></ul></div>
+  <div class="lead-row"><h2>PRD, Spec 작성과 검토</h2><ul class="dash"><li>AI 에이전트로 PRD와 Spec을 작성하고 검토</li></ul></div>
   <div class="cols three">
-    <div><h2>팀 공용 규칙</h2><ul class="dash"><li>팀원과 AI 에이전트용 스킬·규칙을 한 저장소로 통합</li><li>Claude Code와 Codex가 같은 규칙으로 작업</li></ul></div>
+    <div><h2>팀 공용 규칙</h2><ul class="dash"><li>팀원과 AI 에이전트용 스킬, 규칙을 한 저장소로 통합</li><li>Claude Code와 Codex가 같은 규칙으로 작업</li></ul></div>
     <div><h2>직접 만든 스킬</h2><ul class="dash"><li>커밋 스킬: 변경을 의도별로 나누고 시크릿 점검 후 커밋</li><li>티켓 스킬: 서브에이전트로 기존 Jira 티켓과 중복 확인 후 생성</li></ul></div>
-    <div><h2>저장소별 규칙</h2><ul class="dash"><li>모바일·API·인프라 저장소별 AGENTS.md 작성</li><li>에이전트가 지킬 코드 규칙과 확인 절차 정의</li></ul></div>
+    <div><h2>저장소별 규칙</h2><ul class="dash"><li>모바일, API, 인프라 저장소별 AGENTS.md 작성</li><li>에이전트가 지킬 코드 규칙과 확인 절차 정의</li></ul></div>
   </div>
 </section>
 </body>

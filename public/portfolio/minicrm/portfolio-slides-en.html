@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>KakaoTalk Mini-CRM Portfolio</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="../portfolio-line.css">
+<style>
+.cover-result { align-self: center; border-top: .08in solid var(--line); padding-top: .3in; }
+.cover-result b { display: block; font-size: 40pt; font-weight: 800; letter-spacing: -.03em; color: var(--line-ink); line-height: 1.1; }
+.cover-result span { display: block; margin-top: .14in; font-size: 15pt; color: #2b3136; line-height: 1.5; }
+</style>
+</head>
+<body class="minicrm">
+<section class="slide cover">
+  <div class="cover-text">
+    <p class="name">Mini-CRM</p>
+    <p class="lead">Mini-CRM with KakaoTalk notifications</p>
+    <p>A low-cost CRM that uses Google Sheets as the DB and Apps Script for custom HTML forms and KakaoTalk notifications. Replaced the CRM solution the company had been using</p>
+    <p class="role">AlgorithmLabs intern, solo, planning, development</p>
+  </div>
+  <div class="cover-result">
+    <b>5+ hours a day<br>→ 2–3 hours</b>
+    <span>Time the internal sales management team spent managing field sales staff<br>Repetitive internal work cut by 50% or more</span>
+  </div>
+  <div class="timeline">
+    <div class="stop"><i></i><b>2024.02</b><span>Internship started</span></div>
+    <div class="stop"><i></i><b>2024.06</b><span>Planned and built Mini-CRM</span></div>
+    <div class="stop"><i></i><b>2024.08</b><span>Adopted, internship ended</span></div>
+  </div>
+</section>
+<section class="slide">
+  <p class="eyebrow">Mini-CRM</p>
+  <h1>Background</h1>
+  <div class="pair">
+    <div><h2><span class="tag"><i></i>Problem</span>Staff managed by phone, complex CRM</h2><ul class="dash"><li>Managing field sales staff by phone took the sales team <strong>5+ hours a day</strong></li><li>Complex existing CRM, so usage dropped</li><li>Reviewed 5–10 CRMs: custom forms, no KakaoTalk notifications</li></ul></div>
+    <div class="link"></div>
+    <div class="fix"><h2><span class="tag"><i></i>Solution</span>Forms and alerts at near-zero cost</h2><ul class="dash"><li>Google Sheets DB, HTML forms in Apps Script</li><li>KakaoTalk notifications sent from the sheet menu (sales, schedule, meeting reminders)</li><li>Form submissions update customer data automatically</li></ul></div>
+  </div>
+  <div class="pair">
+    <div><h2><span class="tag"><i></i>Problem</span>Maintenance after the internship</h2><ul class="dash"><li>Feedback that the planned AWS server would be hard to maintain after the internship ended</li></ul></div>
+    <div class="link"></div>
+    <div class="fix"><h2><span class="tag"><i></i>Solution</span>A structure non-developers can fix</h2><ul class="dash"><li>Data can be checked by eye in the sheets</li><li>Apps Script files split by feature</li></ul></div>
+  </div>
+</section>
+<section class="slide dense">
+  <p class="eyebrow">Mini-CRM</p>
+  <h1>Development</h1>
+  <div class="cols three">
+    <div><h2>Custom HTML forms</h2><ul class="dash"><li>Customer ID and branch ID mapping gives each link its own information</li><li>Larger text for the users’ age group</li></ul></div>
+    <div><h2>Automatic customer data updates</h2><ul class="dash"><li>Updates data by customer ID when a form is submitted</li><li>No need to check every submitted form</li></ul></div>
+    <div><h2>KakaoTalk notifications</h2><ul class="dash"><li>Sent directly from the sheet menu</li><li>Prospect outreach, schedule management, meeting reminders</li></ul></div>
+  </div>
+  <div class="note-block">
+    <h2>Results</h2>
+    <div>
+      <ul class="dash"><li>Sales staff management time <strong>5+ hours a day → 2–3 hours</strong>, repetitive work cut by 50% or more</li><li>Sales team feedback: simpler and more intuitive than the existing CRM, so easier to use</li></ul>
+    </div>
+    <h2>Tech stack</h2>
+    <p class="stack-row">Google Apps Script　Google Sheets　HTML　KakaoTalk Notification API</p>
+  </div>
+</section>
+</body>
+</html>

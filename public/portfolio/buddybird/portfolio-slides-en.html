@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BuddyBird Portfolio</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="../portfolio-line.css">
+</head>
+<body class="buddybird">
+<section class="slide cover">
+  <div class="cover-text">
+    <p class="name">BuddyBird</p>
+    <p>A mobile app that repeats words in the owner’s voice and records the sounds the parrot makes. Released and running on Google Play and the App Store</p>
+    <p class="role">Software Maestro 17th, team lead of 3, PM, development, AI Agent Coding</p>
+  </div>
+  <img src="cover-en.png" alt="BuddyBird app introduction image">
+  <div class="timeline">
+    <div class="stop"><i></i><b>2026.04</b><span>Development started</span></div>
+    <div class="stop"><i></i><b>2026.06.10</b><span>Released on Google Play and the App Store</span></div>
+    <div class="stop"><i></i><b>2026.11</b><span>About 2,000 total downloads<br>50–60 DAU</span></div>
+  </div>
+</section>
+<section class="slide">
+  <p class="eyebrow">BuddyBird</p>
+  <h1>Background</h1>
+  <div class="pair">
+    <div><h2><span class="tag"><i></i>Problem</span>Hard to manage the parrot’s stress while the owner is away</h2><ul class="dash"><li>Less interaction time with the parrot when the owner goes out</li><li>YouTube or TV played on repeat as a substitute while the owner is out</li><li>A regular home cam cannot catch unusual parrot behavior right away</li></ul></div>
+    <div class="link"></div>
+    <div class="fix"><h2><span class="tag"><i></i>Solution</span>Worry-free outings with the owner’s voice and a pet cam</h2><ul class="dash"><li>Word training with words recorded in the owner’s voice, which also calms the parrot</li><li>Check on the parrot through a remote pet cam</li><li><strong>2026.06.10</strong> Released on Google Play and the App Store</li></ul></div>
+  </div>
+</section>
+<section class="slide dense">
+  <p class="eyebrow">BuddyBird</p>
+  <h1>Development</h1>
+  <div class="cols three">
+    <div><h2>Parrot word training</h2><ul class="dash"><li>Word playback, owner voice recording</li><li>Background play, lock screen controls</li></ul></div>
+    <div><h2>Recording parrot vocal segments</h2><ul class="dash"><li>Vocal segment detection</li><li>Separates parrot sounds from voices and noise for training results</li></ul></div>
+    <div><h2>Remote pet cam</h2><ul class="dash"><li>Built a WebRTC Viewer</li><li>Connects devices across networks via Cloudflare Realtime STUN/TURN</li></ul></div>
+  </div>
+  <div class="pair">
+    <div><h2><span class="tag"><i></i>Problem</span>App playback mistaken for parrot sounds</h2><ul class="dash"><li>App playback could re-enter the mic and be logged as the parrot’s</li></ul></div>
+    <div class="link"></div>
+    <div class="fix"><h2><span class="tag"><i></i>Solution</span>Segment detection, echo removal</h2><ul class="dash"><li>Split vocal segments with Silero VAD</li><li>Removed playback with iOS and Android hardware AEC and WebRTC AEC3</li></ul></div>
+  </div>
+  <div class="note-block">
+    <h2>My role</h2>
+    <div>
+      <ul class="dash"><li><b>Lead, PM</b> Managed the project for a team of three</li><li><b>Marketing</b> Ran channels with over <strong>1,000</strong> followers</li><li><b>App, server</b> Built training sessions, audio routing, and the WebRTC Viewer in React Native (Expo); connected the FastAPI judging server</li><li><b>Automation</b> Automated release and testing with EAS, GitHub Actions, and Maestro</li></ul>
+    </div>
+    <h2>Tech stack</h2>
+    <p class="stack-row">React Native (Expo)　WebRTC　Python (FastAPI)　AWS (SQS, Lambda)　EAS, GitHub Actions, Maestro</p>
+  </div>
+</section>
+<section class="slide">
+  <p class="eyebrow">BuddyBird</p>
+  <h1>AI model development</h1>
+  <div class="pair">
+    <div><h2><span class="tag"><i></i>Problem</span>Very low accuracy of the imitation judging model</h2><ul class="dash"><li>Imitation judging model <strong>accuracy below 30%</strong></li><li>Hard to collect data</li><li>Listening to and labeling about <strong>160,000</strong> collected clips by hand</li></ul></div>
+    <div class="link"></div>
+    <div class="fix"><h2><span class="tag"><i></i>Solution</span>A parrot sound classifier in front of the imitation judging pipeline</h2><ul class="dash"><li>Decided a model that tells parrot sounds apart was needed first</li><li>Chose <strong>Perch 2.0</strong> with Leave-One-Bird-Out validation, training and evaluating on a conure and a quaker in turn</li></ul></div>
+  </div>
+  <div class="steps" style="margin-top:.35in">
+    <div><h2>Data collection</h2><ul class="dash"><li>Collected only consented training recordings, anonymously</li></ul></div>
+    <div><h2>Preprocessing</h2><ul class="dash"><li>Cut sound segments into clips with VAD</li></ul></div>
+    <div><h2>Storage</h2><ul class="dash"><li>Stored about <strong>160,000</strong> clips in S3</li><li>Stored metadata in RDS</li></ul></div>
+    <div><h2>Parrot sound classifier</h2><ul class="dash"><li>Told parrot sounds apart with Perch 2.0 features and logistic regression</li></ul></div>
+  </div>
+</section>
+<section class="slide">
+  <p class="eyebrow">BuddyBird</p>
+  <h1>QA</h1>
+  <div class="pair">
+    <div><h2><span class="tag"><i></i>Problem 1</span>User-reported species input bug</h2><ul class="dash"><li>A user reported species input not working</li></ul></div>
+    <div class="link"></div>
+    <div class="fix"><h2><span class="tag"><i></i>Solution</span>Reproduced live, then fixed</h2><ul class="dash"><li>Reproduced from the user’s report and fixed</li></ul></div>
+  </div>
+  <div class="pair">
+    <div><h2><span class="tag"><i></i>Problem 2</span>Intermittent E2E flow failures</h2><ul class="dash"><li>Firebase initialization slowed boot on the google_apis emulator image</li></ul></div>
+    <div class="link"></div>
+    <div class="fix"><h2><span class="tag"><i></i>Solution</span>Switched to the base AOSP image</h2><ul class="dash"><li>E2E checks only screens and steps, no Firebase</li><li>Passing flows <strong>3 of 5 → 5 of 5</strong></li></ul></div>
+  </div>
+  <div class="steps" style="margin-top:.2in">
+    <div><h2>Scenarios</h2><ul class="dash"><li>Defined pre-release scenarios myself</li></ul></div>
+    <div><h2>Automated tests</h2><ul class="dash"><li>Maestro runs on an Android emulator before PR merge</li></ul></div>
+    <div><h2>Bug reports</h2><ul class="dash"><li>Ticket skill checks for duplicates before filing</li></ul></div>
+    <div><h2>User inquiries</h2><ul class="dash"><li>Reproduced and fixed bugs from inquiries in production</li></ul></div>
+  </div>
+</section>
+<section class="slide">
+  <p class="eyebrow">BuddyBird</p>
+  <h1>AI Coding</h1>
+  <div class="lead-row"><h2>Writing and reviewing PRDs and Specs</h2><ul class="dash"><li>Wrote and reviewed PRDs and Specs with AI agents</li></ul></div>
+  <div class="cols three">
+    <div><h2>Shared team rules</h2><ul class="dash"><li>Unified skills and rules for teammates and AI agents in one repository</li><li>Claude Code and Codex work under the same rules</li></ul></div>
+    <div><h2>Skills I built</h2><ul class="dash"><li>Commit skill: splits changes by intent and checks for secrets before committing</li><li>Ticket skill: a subagent checks existing Jira tickets for duplicates before creating one</li></ul></div>
+    <div><h2>Per-repository rules</h2><ul class="dash"><li>Wrote AGENTS.md for the mobile, API, and infra repositories</li><li>Defined code rules and check steps for agents</li></ul></div>
+  </div>
+</section>
+</body>
+</html>
