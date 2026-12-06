@@ -6,6 +6,7 @@ import './posts.css';
 
 const ARCHIVE_BASE = `${process.env.PUBLIC_URL}/velog`;
 const TAG_LIMIT = 12;
+const POSTS_PER_PAGE = 8;
 
 export default function Posts() {
     const { lang } = useLanguage();
@@ -13,6 +14,7 @@ export default function Posts() {
     const [keyword, setKeyword] = useState('');
     const [tag, setTag] = useState(null);
     const [showAllTags, setShowAllTags] = useState(false);
+    const [page, setPage] = useState(0);
 
     useEffect(() => {
         let cancelled = false;
@@ -66,15 +68,29 @@ export default function Posts() {
         });
     }, [state.index, keyword, tag]);
 
+    // 검색어나 태그가 바뀌면 결과가 달라지므로 첫 페이지로 돌아간다.
+    useEffect(() => {
+        setPage(0);
+    }, [keyword, tag]);
+
+    const pageCount = Math.max(1, Math.ceil(filtered.length / POSTS_PER_PAGE));
+    const currentPage = Math.min(page, pageCount - 1);
+    const pagePosts = filtered.slice(currentPage * POSTS_PER_PAGE, (currentPage + 1) * POSTS_PER_PAGE);
+
+    const goToPage = (next) => {
+        setPage(next);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
     const groups = useMemo(() => {
         const byYear = new Map();
-        filtered.forEach((post) => {
+        pagePosts.forEach((post) => {
             const year = post.date.slice(0, 4);
             if (!byYear.has(year)) byYear.set(year, []);
             byYear.get(year).push(post);
         });
         return [...byYear.entries()].sort((a, b) => b[0].localeCompare(a[0]));
-    }, [filtered]);
+    }, [pagePosts]);
 
     if (state.status === 'loading') {
         return (
@@ -98,21 +114,47 @@ export default function Posts() {
     }
 
     return (
-        <div className="page-content posts-page">
-            <h2 className="posts-heading">{lang === 'en' ? 'Blog' : '블로그'}</h2>
+        <div className="page-content posts-page posts-index">
+            <div className="posts-head">
+                <h2 className="posts-heading">
+                    {lang === 'en' ? 'Blog' : '블로그'}
+                    <span className="posts-count">
+                        {filtered.length === state.index.length
+                            ? (lang === 'en' ? `${state.index.length} posts` : `총 ${state.index.length}편`)
+                            : (lang === 'en'
+                                ? `${filtered.length} of ${state.index.length} posts`
+                                : `${state.index.length}편 중 ${filtered.length}편`)}
+                    </span>
+                </h2>
 
-            <div className="posts-controls">
-                <input
-                    type="search"
-                    className="posts-search"
-                    value={keyword}
-                    onChange={(event) => setKeyword(event.target.value)}
-                    placeholder={lang === 'en' ? 'Search title, summary, tag' : '제목·요약·태그 검색'}
-                    aria-label={lang === 'en' ? 'Search posts' : '글 검색'}
-                />
+                <div className="posts-controls">
+                    <input
+                        type="search"
+                        className="posts-search"
+                        value={keyword}
+                        onChange={(event) => setKeyword(event.target.value)}
+                        placeholder={lang === 'en' ? 'Search title, summary, tag' : '제목·요약·태그 검색'}
+                        aria-label={lang === 'en' ? 'Search posts' : '글 검색'}
+                    />
+                </div>
+            </div>
 
-                {allTags.length > 0 && (
+            {allTags.length > 0 && (
+                <aside className="posts-aside" aria-label={lang === 'en' ? 'Tags' : '태그'}>
+                    <h3 className="posts-aside-heading">{lang === 'en' ? 'Tags' : '태그'}</h3>
                     <div className="posts-tags">
+                        {/* 태그를 다 펼치면 목록이 길어지므로 접기 버튼은 맨 앞에 둔다. */}
+                        {allTags.length > TAG_LIMIT && (
+                            <button
+                                type="button"
+                                className="posts-tag posts-tag-toggle"
+                                onClick={() => setShowAllTags((prev) => !prev)}
+                            >
+                                {showAllTags
+                                    ? (lang === 'en' ? 'Show less' : '접기')
+                                    : `+ ${allTags.length - TAG_LIMIT}`}
+                            </button>
+                        )}
                         <button
                             type="button"
                             className={tag === null ? 'posts-tag active' : 'posts-tag'}
@@ -130,57 +172,80 @@ export default function Posts() {
                                 {name} <span className="posts-tag-count">{count}</span>
                             </button>
                         ))}
-                        {allTags.length > TAG_LIMIT && (
-                            <button
-                                type="button"
-                                className="posts-tag posts-tag-toggle"
-                                onClick={() => setShowAllTags((prev) => !prev)}
-                            >
-                                {showAllTags
-                                    ? (lang === 'en' ? 'Show less' : '접기')
-                                    : `+ ${allTags.length - TAG_LIMIT}`}
-                            </button>
-                        )}
                     </div>
+                </aside>
+            )}
+
+            <div className="posts-main">
+                {filtered.length === 0 ? (
+                    <p className="posts-status">
+                        {lang === 'en' ? 'No posts matched.' : '조건에 맞는 글이 없습니다.'}
+                    </p>
+                ) : (
+                    groups.map(([year, posts]) => (
+                        <section key={year} className="posts-year">
+                            <h3 className="posts-year-heading">{year}</h3>
+                            <ul className="posts-list">
+                                {posts.map((post) => (
+                                    <li key={post.slug} className="posts-item">
+                                        <Link to={`/posts/${post.slug}`} className="posts-item-link">
+                                            <span className="posts-item-title">{post.title}</span>
+                                            <span className="posts-item-date">{post.date}</span>
+                                        </Link>
+                                        {post.summary && <p className="posts-item-summary">{post.summary}</p>}
+                                        {(post.tags || []).length > 0 && (
+                                            <p className="posts-item-tags">
+                                                {post.tags.map((name) => (
+                                                    <button
+                                                        key={name}
+                                                        type="button"
+                                                        className="posts-item-tag"
+                                                        onClick={() => setTag(name)}
+                                                    >
+                                                        #{name}
+                                                    </button>
+                                                ))}
+                                            </p>
+                                        )}
+                                    </li>
+                                ))}
+                            </ul>
+                        </section>
+                    ))
+                )}
+
+                {pageCount > 1 && (
+                    <nav className="posts-pager" aria-label={lang === 'en' ? 'Pages' : '페이지'}>
+                        <button
+                            type="button"
+                            onClick={() => goToPage(currentPage - 1)}
+                            disabled={currentPage === 0}
+                            aria-label={lang === 'en' ? 'Previous page' : '이전 페이지'}
+                        >
+                            ‹
+                        </button>
+                        {Array.from({ length: pageCount }, (_, index) => (
+                            <button
+                                key={index}
+                                type="button"
+                                className={index === currentPage ? 'active' : undefined}
+                                onClick={() => goToPage(index)}
+                                aria-current={index === currentPage ? 'page' : undefined}
+                            >
+                                {index + 1}
+                            </button>
+                        ))}
+                        <button
+                            type="button"
+                            onClick={() => goToPage(currentPage + 1)}
+                            disabled={currentPage >= pageCount - 1}
+                            aria-label={lang === 'en' ? 'Next page' : '다음 페이지'}
+                        >
+                            ›
+                        </button>
+                    </nav>
                 )}
             </div>
-
-            {filtered.length === 0 ? (
-                <p className="posts-status">
-                    {lang === 'en' ? 'No posts matched.' : '조건에 맞는 글이 없습니다.'}
-                </p>
-            ) : (
-                groups.map(([year, posts]) => (
-                    <section key={year} className="posts-year">
-                        <h3 className="posts-year-heading">{year}</h3>
-                        <ul className="posts-list">
-                            {posts.map((post) => (
-                                <li key={post.slug} className="posts-item">
-                                    <Link to={`/posts/${post.slug}`} className="posts-item-link">
-                                        <span className="posts-item-title">{post.title}</span>
-                                        <span className="posts-item-date">{post.date}</span>
-                                    </Link>
-                                    {post.summary && <p className="posts-item-summary">{post.summary}</p>}
-                                    {(post.tags || []).length > 0 && (
-                                        <p className="posts-item-tags">
-                                            {post.tags.map((name) => (
-                                                <button
-                                                    key={name}
-                                                    type="button"
-                                                    className="posts-item-tag"
-                                                    onClick={() => setTag(name)}
-                                                >
-                                                    #{name}
-                                                </button>
-                                            ))}
-                                        </p>
-                                    )}
-                                </li>
-                            ))}
-                        </ul>
-                    </section>
-                ))
-            )}
         </div>
     );
 }

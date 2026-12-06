@@ -1,19 +1,47 @@
 .posts-page {
     max-width: 760px;
+    margin: 0 auto;
+}
+
+/* 글 목록(/posts) 전용 레이아웃. 홈 화면도 .posts-page를 같이 쓰므로 별도 클래스로 둔다.
+   좁은 화면: 제목·검색 → 태그 칩 → 목록 순서로 쌓는다.
+   넓은 화면: 목록 오른쪽에 태그 열을 붙인다. */
+.posts-index {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "head"
+        "aside"
+        "main";
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.posts-head { grid-area: head; }
+.posts-main { grid-area: main; }
+.posts-aside { grid-area: aside; margin-bottom: 24px; }
+
+.posts-aside-heading {
+    display: none;
+    margin: 0 0 10px 0;
+    color: #868e96;
+    font-size: 0.85em;
+    font-weight: 600;
 }
 
 .posts-heading {
-    margin: 0 0 4px 0;
+    margin: 0 0 20px 0;
 }
 
-.posts-subheading {
-    margin: 0 0 20px 0;
+.posts-count {
+    margin-left: 10px;
     color: #868e96;
-    font-size: 0.9em;
+    font-size: 0.6em;
+    font-weight: 500;
 }
 
 .posts-controls {
-    margin-bottom: 24px;
+    margin-bottom: 12px;
 }
 
 .posts-search {
@@ -37,7 +65,6 @@
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
-    margin-top: 12px;
 }
 
 .posts-tag {
@@ -69,6 +96,43 @@
 .posts-tag-toggle {
     border-style: dashed;
     color: #868e96;
+}
+
+.posts-pager {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin: 8px 0 24px 0;
+}
+
+.posts-pager button {
+    min-width: 34px;
+    height: 34px;
+    padding: 0 8px;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #495057;
+    font-family: inherit;
+    font-size: 0.9em;
+    cursor: pointer;
+}
+
+.posts-pager button:hover:not(:disabled) {
+    border-color: #20c997;
+    color: #20c997;
+}
+
+.posts-pager button.active {
+    border-color: #20c997;
+    background-color: #20c997;
+    color: #ffffff;
+}
+
+.posts-pager button:disabled {
+    opacity: 0.4;
+    cursor: default;
 }
 
 .posts-year {
@@ -157,4 +221,67 @@
 
 .posts-status {
     color: #868e96;
+}
+
+@media (min-width: 1200px) {
+    .posts-index {
+        grid-template-columns: minmax(0, 760px) 200px;
+        grid-template-areas:
+            "head aside"
+            "main aside";
+        column-gap: 40px;
+        justify-content: center;
+        max-width: 1000px;
+    }
+
+    .posts-controls {
+        margin-bottom: 24px;
+    }
+
+    .posts-aside {
+        align-self: start;
+        position: sticky;
+        top: 20px;
+        max-height: calc(100vh - 40px);
+        overflow-y: auto;
+        margin-bottom: 0;
+        padding-top: 8px;
+    }
+
+    .posts-aside-heading {
+        display: block;
+    }
+
+    .posts-aside .posts-tags {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        gap: 2px;
+    }
+
+    .posts-aside .posts-tag {
+        display: flex;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 5px 10px;
+        border: none;
+        border-radius: 6px;
+        background: none;
+        text-align: left;
+        font-size: 0.85em;
+    }
+
+    .posts-aside .posts-tag:hover {
+        background-color: #e9ecef;
+        color: #212529;
+    }
+
+    .posts-aside .posts-tag.active {
+        background-color: #20c997;
+        color: #ffffff;
+    }
+
+    .posts-aside .posts-tag-toggle {
+        justify-content: flex-start;
+        color: #868e96;
+    }
 }
