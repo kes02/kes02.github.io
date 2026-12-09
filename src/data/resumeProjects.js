@@ -11,7 +11,7 @@ const resumeProjects = [
             org: '소프트웨어 마에스트로 17기',
             period: '2026.04 ~ 현재',
             why: '보호자가 집을 비우면 앵무새와의 상호작용 시간이 줄고, 기존 대안은 유튜브, TV 반복 재생이나 일반 홈캠에 머물렀습니다. 보호자 목소리로 단어를 들려주는 학습을 첫 기능으로 정해 2026.06.10 Google Play, App Store에 출시했습니다.',
-            result: '누적 다운로드 2,000건, DAU 50명, 60개국 서비스, 판별 모델 논문 2편 수상, PyTorch Day Korea 2026 발표',
+            result: '누적 다운로드 2,500건, DAU 50명, 70개국 서비스, 판별 모델 논문 2편 수상, PyTorch Day Korea 2026 발표',
             stack: 'React Native (Expo), WebRTC, Python, FastAPI, Perch 2.0, AWS (ECS, SQS, S3), Pulumi, EAS, GitHub Actions, Maestro, GA4',
         },
         en: {
@@ -20,7 +20,7 @@ const resumeProjects = [
             org: 'Software Maestro 17th',
             period: 'Apr 2026 – Present',
             why: 'When owners leave home, parrots get less interaction, and the alternatives were looping YouTube/TV or generic home cameras. We chose word training with the owner’s voice as the first feature and launched on Google Play and the App Store on June 10, 2026.',
-            result: '2,000 downloads, 50 DAU, 60 countries, 2 award-winning papers on the classifier, PyTorch Day Korea 2026 talk',
+            result: '2,500 downloads, 50 DAU, 70 countries, 2 award-winning papers on the classifier, PyTorch Day Korea 2026 talk',
             stack: 'React Native (Expo), WebRTC, Python, FastAPI, Perch 2.0, AWS (ECS, SQS, S3), Pulumi, EAS, GitHub Actions, Maestro, GA4',
         },
         items: [

@@ -17,7 +17,7 @@ const roles = [
     {
         key: 'pm',
         resume: ['teacher-agent', 'univ-counseling', 'ai-education', 'recording-module', 'pomopet'],
-        summary: { ko: 'BuddyBird 3인 팀 팀장으로 문제 정의부터 출시, 마케팅, 분석까지 맡아 60개국, 누적 다운로드 2,000건 서비스로 키웠습니다. 인턴 때는 영업팀의 하루 5시간 전화 관리를 알림톡 Mini-CRM으로 2~3시간으로 줄였습니다.', en: 'As team lead of BuddyBird, I took it from problem definition through launch, marketing, and analytics to 60 countries and 2,000 downloads. As an intern I replaced 5 hours a day of phone follow-ups with a KakaoTalk Mini-CRM, down to 2–3 hours.' },
+        summary: { ko: 'BuddyBird 3인 팀 팀장으로 문제 정의부터 출시, 마케팅, 분석까지 맡아 70개국, 누적 다운로드 2,500건 서비스로 키웠습니다. 인턴 때는 영업팀의 하루 5시간 전화 관리를 알림톡 Mini-CRM으로 2~3시간으로 줄였습니다.', en: 'As team lead of BuddyBird, I took it from problem definition through launch, marketing, and analytics to 70 countries and 2,500 downloads. As an intern I replaced 5 hours a day of phone follow-ups with a KakaoTalk Mini-CRM, down to 2–3 hours.' },
         label: { ko: 'PM', en: 'PM' },
         title: { ko: 'PM (프로덕트 매니저)', en: 'Product Manager' },
         skills: 'Jira, Notion, Slack, Figma, GA4, Looker Studio, ai-canvas.io (AI Agent workflow), Claude Code, Codex',
@@ -50,7 +50,7 @@ const roles = [
     {
         key: 'fullstack',
         resume: ['univ-counseling', 'mini-crm', 'boj-fetch', 'alledin'],
-        summary: { ko: 'React Native 앱, FastAPI 서버, AI 모델까지 BuddyBird 전 구간을 만들어 60개국에 출시했습니다. React.js와 Spring Boot로 경량형 CRM을 기획부터 배포까지 혼자 만들어 KCC 2025에서 발표했습니다.', en: 'I built BuddyBird end to end, from the React Native app to the FastAPI server and AI model, and shipped it in 60 countries. I also built a lightweight CRM alone with React.js and Spring Boot, from planning to deployment, and presented it at KCC 2025.' },
+        summary: { ko: 'React Native 앱, FastAPI 서버, AI 모델까지 BuddyBird 전 구간을 만들어 70개국에 출시했습니다. React.js와 Spring Boot로 경량형 CRM을 기획부터 배포까지 혼자 만들어 KCC 2025에서 발표했습니다.', en: 'I built BuddyBird end to end, from the React Native app to the FastAPI server and AI model, and shipped it in 70 countries. I also built a lightweight CRM alone with React.js and Spring Boot, from planning to deployment, and presented it at KCC 2025.' },
         label: { ko: 'Full-stack', en: 'Full-stack' },
         title: { ko: '풀스택 엔지니어', en: 'Full-stack Engineer' },
         skills: 'Java (Spring Boot, JPA), Python (FastAPI), C, React.js, React Native (Expo), WebRTC, MySQL, AWS (EC2, RDS, ECS, SQS, S3)',
@@ -61,7 +61,7 @@ const roles = [
     {
         key: 'backend',
         resume: ['buddybird-api-java', 'univ-counseling', 'distrip', 'mini-crm'],
-        summary: { ko: 'Java, Spring Boot로 Alledin, 경량형 CRM 서버를 만들었고, 운영 중인 BuddyBird 모바일 API를 Spring Boot, JPA로 다시 구현했습니다. BuddyBird에서는 SQS 큐로 AI 판정 서버를 연결해 60개국 서비스를 운영하고 있습니다.', en: 'I built Alledin and a lightweight CRM in Java and Spring Boot, and reimplemented BuddyBird’s live mobile API with Spring Boot and JPA. At BuddyBird I connected the AI judging server through SQS for a service running in 60 countries.' },
+        summary: { ko: 'Java, Spring Boot로 Alledin, 경량형 CRM 서버를 만들었고, 운영 중인 BuddyBird 모바일 API를 Spring Boot, JPA로 다시 구현했습니다. BuddyBird에서는 SQS 큐로 AI 판정 서버를 연결해 70개국 서비스를 운영하고 있습니다.', en: 'I built Alledin and a lightweight CRM in Java and Spring Boot, and reimplemented BuddyBird’s live mobile API with Spring Boot and JPA. At BuddyBird I connected the AI judging server through SQS for a service running in 70 countries.' },
         label: { ko: 'Backend', en: 'Backend' },
         title: { ko: '백엔드 엔지니어 (Java)', en: 'Backend Engineer (Java)' },
         skills: 'Java (Spring Boot, Spring Security, JPA), Python (FastAPI), C, MySQL, PostgreSQL, AWS (EC2, RDS, ECS, SQS, S3), Docker, GitHub Actions',

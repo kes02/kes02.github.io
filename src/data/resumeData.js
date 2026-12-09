@@ -10,7 +10,7 @@ export const links = [
 const resumeData = {
     ko: {
         name: '정희진',
-        highlights: ['누적 다운로드 2,000건', '60개국 서비스', '학회 논문 2편 수상', 'PyTorch Day Korea 2026 연사', '반복 업무 50% 단축', '오픈소스 PR 5건 머지'],
+        highlights: ['누적 다운로드 2,500건', '70개국 서비스', '학회 논문 2편 수상', 'PyTorch Day Korea 2026 연사', '반복 업무 50% 단축', '오픈소스 PR 5건 머지'],
         sections: {
             skills: '스킬',
             featured: '대표 프로젝트',
@@ -82,7 +82,7 @@ const resumeData = {
     },
     en: {
         name: 'Heejin Jung',
-        highlights: ['2,000 downloads', '60 countries', '2 award-winning papers', 'PyTorch Day Korea 2026 speaker', '50% less repetitive work', '5 merged open-source PRs'],
+        highlights: ['2,500 downloads', '70 countries', '2 award-winning papers', 'PyTorch Day Korea 2026 speaker', '50% less repetitive work', '5 merged open-source PRs'],
         sections: {
             skills: 'Skills',
             featured: 'Featured Projects',

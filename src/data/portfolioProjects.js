@@ -11,7 +11,7 @@ const projects = [
             period: '2026.04 ~ 현재',
             role: '소프트웨어 마에스트로 17기, 3인 팀 팀장, 모바일, 백엔드, 배포',
             summary: '보호자가 집을 비운 동안에도 앵무새에게 단어를 반복해 들려주고, 따라 한 발화를 기록하는 앱입니다. Google Play와 App Store에 출시해 운영하고 있습니다.',
-            result: '누적 다운로드 2,000건, 일간 활성 사용자 50명, 60개국에서 서비스 중',
+            result: '누적 다운로드 2,500건, 일간 활성 사용자 50명, 70개국에서 서비스 중',
             features: [
                 '앵무새 단어 학습과 온디바이스 VAD 기반 발화 자동 녹음',
                 '사람 목소리, 잡음과 앵무새 소리를 구분하는 발화 판정',
@@ -40,7 +40,7 @@ const projects = [
             period: 'Apr 2026 – Present',
             role: 'Software Maestro 17th, team lead, team of three, mobile, backend, deployment',
             summary: 'An app that plays words to a parrot while its owner is away and records the bird’s attempts to imitate them. Released on Google Play and the App Store.',
-            result: '2,000 cumulative downloads, 50 daily active users, serving users in 60 countries',
+            result: '2,500 cumulative downloads, 50 daily active users, serving users in 70 countries',
             features: [
                 'Parrot word learning and automatic vocalization recording with on-device VAD',
                 'Classification of parrot sounds against human speech and noise',

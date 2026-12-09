@@ -6,13 +6,13 @@ const resumeBriefs = {
     buddybird: {
         ko: {
             team: '소프트웨어 마에스트로 17기, 3인 팀 팀장',
-            lead: '보호자가 집을 비운 동안 앵무새에게 보호자 목소리로 단어를 들려주고 따라 한 소리를 기록하는 앱. 누적 다운로드 2,000건, DAU 50명, 60개국',
-            line: '누적 다운로드 2,000건, DAU 50명, 60개국, 앵무새 소리 판별 모델 개발',
+            lead: '보호자가 집을 비운 동안 앵무새에게 보호자 목소리로 단어를 들려주고 따라 한 소리를 기록하는 앱. 누적 다운로드 2,500건, DAU 50명, 70개국',
+            line: '누적 다운로드 2,500건, DAU 50명, 70개국, 앵무새 소리 판별 모델 개발',
         },
         en: {
             team: 'Software Maestro 17th, team lead of 3',
-            lead: 'An app that plays words to parrots in the owner’s voice while they are away and records the imitations. 2,000 downloads, 50 DAU, 60 countries',
-            line: '2,000 downloads, 50 DAU, 60 countries; built the parrot-sound classifier',
+            lead: 'An app that plays words to parrots in the owner’s voice while they are away and records the imitations. 2,500 downloads, 50 DAU, 70 countries',
+            line: '2,500 downloads, 50 DAU, 70 countries; built the parrot-sound classifier',
         },
         bullets: [
             { roles: ['ai'], area: { ko: 'AI 모델', en: 'AI model' }, ko: '분리 모델 3종이 앵무새 흉내까지 지움 → Perch 2.0 임베딩 판별 모델로 전환, 학습에 없던 녹음에서 흉내 16/16건 구분 (논문 2편 수상)', en: 'separation models also erased parrot imitations → switched to a Perch 2.0 embedding classifier that caught 16/16 imitations on unseen recordings (2 award-winning papers)' },
