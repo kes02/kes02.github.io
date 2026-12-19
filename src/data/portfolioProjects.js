@@ -19,7 +19,7 @@ const projects = [
                 '잠금 화면 제어, 백그라운드 재생, 사용자 단어 녹음 업로드'
             ],
             work: [
-                'Silero VAD로 발화 구간을 분할하고 iOS, Android에 OS 하드웨어 AEC와 WebRTC AEC3를 통합해 재생음 에코를 제거했습니다.',
+                '단어를 재생하는 구간에서는 녹음하지 않고, 무음과 휴식 구간에서만 Gap VAD로 소리 구간을 잘라 앱 재생음이 앵무새 발화로 기록되지 않게 했습니다.',
                 'WebRTC Viewer 화면을 개발하고 Cloudflare Realtime STUN/TURN으로 서로 다른 네트워크의 기기를 연결했습니다.',
                 'FastAPI 판정 서버에 앵무새 소리 구분 모델을 통합하고 ECS와 SQS 기반으로 배포했습니다.',
                 'EAS, GitHub Actions 빌드, Maestro E2E 테스트, TestFlight, Google Play 배포를 자동화했습니다.'
@@ -48,7 +48,7 @@ const projects = [
                 'Lock-screen controls, background playback, and custom word recordings'
             ],
             work: [
-                'Segmented vocalizations with Silero VAD and integrated hardware AEC and WebRTC AEC3 on iOS and Android to remove playback echo.',
+                'Kept app playback out of the recordings by not recording while words play and extracting sound segments with a gap VAD only during silent and rest intervals.',
                 'Built the WebRTC viewer and connected devices across networks with Cloudflare Realtime STUN/TURN.',
                 'Integrated the parrot-sound classifier into FastAPI and deployed it with ECS and SQS.',
                 'Automated EAS and GitHub Actions builds, Maestro end-to-end tests, and mobile releases.'

@@ -42,7 +42,7 @@ const roles = [
         summary: { ko: 'BuddyBird에서 분리 모델 3종이 앵무새 흉내까지 지우는 문제를 판별 방식으로 바꿔 풀었습니다. Perch 2.0 임베딩 기반 판별 모델로 논문 2편이 수상했고 PyTorch Day Korea 2026에서 발표했으며, 모델을 SQS, ECS 판정 서버로 실서비스에 올렸습니다.', en: 'At BuddyBird I solved separation models erasing parrot imitations by switching to classification. The Perch 2.0 embedding classifier won awards for two papers, was presented at PyTorch Day Korea 2026, and runs in production on an SQS and ECS judging server.' },
         label: { ko: 'AI Engineer', en: 'AI Engineer' },
         title: { ko: 'AI 엔지니어', en: 'AI Engineer' },
-        skills: 'Python (FastAPI), C, Perch 2.0, Silero VAD, WebRTC AEC3, AWS (ECS, SQS, S3), ai-canvas.io',
+        skills: 'Python (FastAPI), C, Perch 2.0, Silero VAD, AWS (ECS, SQS, S3), ai-canvas.io',
         featured: ['buddybird', 'ai-education', 'ai-agent-workflow'],
         order: ['teacher-agent', 'univ-counseling', 'mini-crm', 'alledin'],
         areas: ['AI 모델', '데이터', '앱', '백엔드', '개발', '풀스택', '프론트엔드', '기획', 'PM', 'QA', '배포', '마케팅'],
