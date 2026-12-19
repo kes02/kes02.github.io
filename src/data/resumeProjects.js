@@ -31,8 +31,8 @@ const resumeProjects = [
             },
             {
                 roles: ['fullstack', 'ai'],
-                ko: { area: '앱 오디오', problem: '앱이 재생한 단어가 앵무새 발화로 잘못 기록될 수 있었습니다.', cause: '앱 재생음이 마이크로 다시 들어왔습니다.', solution: '온디바이스 Silero VAD로 발화 구간을 나눠 자동 녹음하고, OS 하드웨어 AEC와 WebRTC AEC3 네이티브 모듈을 iOS, Android에 통합해 재생음 에코를 제거했습니다.', result: '' },
-                en: { area: 'App audio', problem: 'Words the app played could be recorded as the parrot’s voice.', cause: 'Playback audio re-entered the microphone.', solution: 'Segmented vocalizations with on-device Silero VAD and integrated hardware AEC and WebRTC AEC3 native modules on iOS and Android to remove playback echo.', result: '' },
+                ko: { area: '앱 오디오', problem: '앱이 재생한 단어가 앵무새 발화로 잘못 기록될 수 있었습니다.', cause: '앱 재생음이 마이크로 다시 들어왔습니다.', solution: '단어를 재생하는 구간에서는 녹음하지 않고, 무음과 휴식 구간에서만 Gap VAD로 소리 구간을 잘라 자동 녹음했습니다.', result: '' },
+                en: { area: 'App audio', problem: 'Words the app played could be recorded as the parrot’s voice.', cause: 'Playback audio re-entered the microphone.', solution: 'Stopped recording while words play and automatically recorded sound segments extracted with a gap VAD only during silent and rest intervals.', result: '' },
             },
             {
                 roles: ['backend', 'tpm', 'fullstack', 'ai'],
