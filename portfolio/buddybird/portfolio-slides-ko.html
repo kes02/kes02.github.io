@@ -40,7 +40,7 @@
   <div class="pair">
     <div><h2><span class="tag"><i></i>문제</span>앱 재생음의 앵무새 소리 오인</h2><ul class="dash"><li>앱이 재생한 단어가 마이크로 다시 들어와 앵무새 발화로 잘못 기록될 가능성</li></ul></div>
     <div class="link"></div>
-    <div class="fix"><h2><span class="tag"><i></i>해결</span>발화 구간 분리와 에코 제거</h2><ul class="dash"><li>Silero VAD로 발화 구간 분리</li><li>iOS, Android 하드웨어 AEC와 WebRTC AEC3로 재생음 제거</li></ul></div>
+    <div class="fix"><h2><span class="tag"><i></i>해결</span>재생 구간 녹음 제외</h2><ul class="dash"><li>단어를 재생하는 구간에서는 녹음하지 않음</li><li>무음, 휴식 구간에서만 Gap VAD로 소리 구간 추출</li></ul></div>
   </div>
   <div class="note-block">
     <h2>맡은 역할</h2>
