@@ -10,6 +10,17 @@ import resumeBriefs from '../data/resumeBriefs';
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' };
 
+// 같은 영역(백엔드 등)의 항목은 한 번만 라벨을 달고 묶는다. 순서는 첫 등장 위치를 따른다.
+function groupByArea(bullets) {
+    const groups = [];
+    bullets.forEach((b) => {
+        const g = b.area && groups.find((x) => x.area?.ko === b.area.ko);
+        if (g) g.items.push(b);
+        else groups.push({ area: b.area, items: [b] });
+    });
+    return groups;
+}
+
 function FeaturedProject({ project, lang, role, labels, limit = 5 }) {
     const c = project[lang];
     const brief = resumeBriefs[project.id];
@@ -27,8 +38,19 @@ function FeaturedProject({ project, lang, role, labels, limit = 5 }) {
             <p className="rs-lead">{brief[lang].lead || brief[lang].line}</p>
             {bullets.length > 0 && (
                 <ul className="rs-items">
-                    {bullets.map((b) => (
-                        <li key={b.ko}>{b.area && <><b className="rs-bullet-role">{b.area[lang]}</b>: </>}{b[lang]}</li>
+                    {groupByArea(bullets).map((g) => (
+                        g.items.length === 1 || !g.area ? (
+                            g.items.map((b) => (
+                                <li key={b.ko}>{b.area && <><b className="rs-bullet-role">{b.area[lang]}</b>: </>}{b[lang]}</li>
+                            ))
+                        ) : (
+                            <li key={g.area.ko}>
+                                <b className="rs-bullet-role">{g.area[lang]}</b>
+                                <ul className="rs-subitems">
+                                    {g.items.map((b) => <li key={b.ko}>{b[lang]}</li>)}
+                                </ul>
+                            </li>
+                        )
                     ))}
                 </ul>
             )}
@@ -138,10 +160,10 @@ export default function Resume() {
                 </div>
             )}
 
-            <header className="rs-header">
-                <h1 className="rs-name">{d.name}</h1>
+            <header className="rs-header rs-print-only">
+                <h1 className="rs-name rs-print-only">{d.name}</h1>
                 <p className="rs-title">{role.title[lang]}</p>
-                <p className="rs-contact">
+                <p className="rs-contact rs-print-only">
                     <a href="mailto:hjjung1220@gmail.com">hjjung1220@gmail.com</a>
                     {' | '}<a href="https://github.com/kes02" {...ext}>github.com/kes02</a>
                     {' | '}<a href="https://kes02.github.io" {...ext}>kes02.github.io</a>
@@ -149,12 +171,6 @@ export default function Resume() {
             </header>
 
             {/* 1장: 기술과 대표 프로젝트 */}
-            {role.summary?.[lang] && (
-                <section className="rs-section rs-summary">
-                    <p>{role.summary[lang]}</p>
-                </section>
-            )}
-
             <section className="rs-section">
                 <h2>{d.labels.skills}</h2>
                 <p className="rs-skill-line">{role.skills}</p>

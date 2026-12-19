@@ -423,11 +423,11 @@ const resumeProjects = [
     },
     {
         id: 'recording-module',
-        sort: 202407,
+        sort: 202404,
         ko: {
             title: 'React.js 화면/음성 녹화 모듈 개발',
             role: '알고리즘랩스 인턴, 1인, 프론트엔드',
-            period: '2024.07',
+            period: '2024.04',
             why: '회사가 사용을 권하던 외부 화면 녹화 서비스에 유료 광고 문제가 있었고, 사용자마다 다른 이슈가 자주 생겨 일일이 대응하기 어려웠습니다. 자사 녹화 모듈로 바꾸는 개발을 맡았습니다.',
             result: '예상 1주 개발을 4일 만에 완료, 개발팀에 인수인계 후 회사 시스템에 반영, 외부 녹화 서비스를 자사 모듈로 교체',
             stack: 'React.js, HTML, MediaStream API',
@@ -435,7 +435,7 @@ const resumeProjects = [
         en: {
             title: 'React.js screen and voice recording module',
             role: 'AlgorithmLabs intern, solo, frontend',
-            period: 'Jul 2024',
+            period: 'Apr 2024',
             why: 'The external screen recorder the company recommended showed paid ads and produced different issues for each user, which the company could not handle one by one. I built an in-house replacement.',
             result: 'Finished a one-week estimate in 4 days, handed over to the dev team and shipped in the company system, replacing the external recorder',
             stack: 'React.js, HTML, MediaStream API',
