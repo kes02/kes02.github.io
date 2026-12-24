@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 
 const USERNAME = 'kes02';
-const ENDPOINT = 'https://v2.velog.io/graphql';
+const ENDPOINT = 'https://v3.velog.io/graphql';
 const PAGE_SIZE = 50;
 const LATEST_COUNT = 5;
 const REQUEST_GAP_MS = 200;
@@ -14,16 +14,16 @@ const DATA_FILE = path.join(__dirname, '../data/velog.json');
 const QUARANTINE_DIR = path.join(__dirname, '../../archive/velog');
 
 const LIST_QUERY = `
-query($username: String, $cursor: ID, $limit: Int) {
-  posts(username: $username, cursor: $cursor, limit: $limit) {
+query($input: GetPostsInput!) {
+  posts(input: $input) {
     id
     released_at
   }
 }`;
 
 const POST_QUERY = `
-query($id: ID) {
-  post(id: $id) {
+query($input: ReadPostInput!) {
+  post(input: $input) {
     id
     title
     url_slug
@@ -57,7 +57,7 @@ async function fetchPostIds() {
     let cursor = null;
 
     while (true) {
-        const data = await gql(LIST_QUERY, { username: USERNAME, cursor, limit: PAGE_SIZE });
+        const data = await gql(LIST_QUERY, { input: { username: USERNAME, cursor, limit: PAGE_SIZE } });
         const page = data.posts || [];
         if (page.length === 0) break;
 
@@ -136,7 +136,7 @@ async function main() {
 
     const posts = [];
     for (const id of ids) {
-        const data = await gql(POST_QUERY, { id });
+        const data = await gql(POST_QUERY, { input: { id } });
         posts.push(data.post);
         await sleep(REQUEST_GAP_MS);
     }
